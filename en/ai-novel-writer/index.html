@@ -63,7 +63,7 @@
       <aside class="project-toc" aria-label="On this page">
         <p>README / 01</p>
 
-        <nav><a href="#positioning">Positioning</a><a href="#workflow">Writing flow</a><a href="#capabilities">Capabilities</a><a href="#demo">English setup guide</a><a href="#data">Models and data</a><a href="#install">Install</a><a href="#boundaries">Boundaries</a><a href="#faq">FAQ</a><a class="readme-source" href="https://github.com/EthanYoQ/Pagekin/blob/master/README_en.md" target="_blank" rel="noreferrer">Read original README</a></nav>
+        <nav><a href="#positioning">Positioning</a><a href="#manuscript-import">Try a manuscript import</a><a href="#workflow">Writing flow</a><a href="#capabilities">Capabilities</a><a href="#demo">English setup guide</a><a href="#data">Models and data</a><a href="#install">Install</a><a href="#boundaries">Boundaries</a><a href="#faq">FAQ</a><a class="readme-source" href="https://github.com/EthanYoQ/Pagekin/blob/master/README_en.md" target="_blank" rel="noreferrer">Read original README</a></nav>
       </aside>
 
       <article class="readme">
@@ -76,6 +76,16 @@
           <ul><li><strong>The app is free; model usage is separate.</strong> Pagekin is open source under GPL-3.0. It includes no model credits, and cloud providers may charge for usage. <a href="#faq">Read about software and model costs</a>.</li><li><strong>Local files do not mean every AI request stays local.</strong> Cloud generation sends the relevant prompts and story context to your chosen provider. Local Ollama use requires a model and service that you prepare separately. <a href="#data">See models and data</a>.</li><li><strong>Try one chapter before moving a manuscript.</strong> The <a href="#english-demo">50-second English demo</a> follows a brass-key clue through setup, a chapter blueprint, and a timeline check. Use the <a href="/en/ai-novel-writer/chapter-continuity/#checklist">copyable continuity checklist</a> to test your own story handoff. <a href="#install">See installation and model setup</a>.</li></ul>
           <blockquote><p>The model provides drafts and suggestions. The author decides what to keep.</p></blockquote>
           </div>
+        </section>
+
+        <section class="readme-section reveal" id="manuscript-import">
+          <h2>Try a two-chapter manuscript before moving your novel</h2>
+          <p>Will your chapter breaks survive the move? <a href="grayglass-sample.txt" download>Download the two-chapter Grayglass manuscript (TXT)</a> and try it in a practice book.</p>
+          <ol>
+            <li>Create a practice book, open the import dialog, choose <strong>My manuscript</strong>, and select the downloaded file.</li>
+            <li>Check the preview for <em>The Ferry Receipt</em> (148 words) and <em>Locker Nine</em> (133 words). You can close the preview here. Confirming the import saves both chapters as finalized text in the practice book.</li>
+            <li>Save a copy of the file. Remove <code>Chapter 1:</code> and <code>Chapter 2:</code> from the heading lines, leaving the titles and prose intact. In Pagekin 1.5.3 this copy previews as one chapter. When preparing your own text file, put the chapter number and title together on a line above the prose.</li>
+          </ol>
         </section>
 
         <section class="readme-section reveal" id="workflow">
