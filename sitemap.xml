@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://www.orz.md/</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://www.orz.md/ai-novel-writer/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.orz.md/en/ai-novel-writer/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.orz.md/en/ai-novel-writer/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.orz.md/en/ai-novel-writer/chapter-continuity/</loc><lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://www.orz.md/ai-novel-writer/demo/</loc>
@@ -36,4 +36,16 @@
   </url>
   <url><loc>https://www.orz.md/whisper-input/</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://www.orz.md/ai-novel-writer/chapter-blueprint/</loc><lastmod>2026-11-24</lastmod></url>
+  <url>
+    <loc>https://www.orz.md/en/ai-novel-writer/watch/grayglass/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.orz.md/assets/shots/pagekin-grayglass-1.5.3-en.jpg</video:thumbnail_loc>
+      <video:title>From a brass key to chapter two in Pagekin</video:title>
+      <video:description>Follow Mara through a two-chapter mystery in Pagekin 1.5.3. See the story setup, chapter blueprint, timeline check and manuscript editor in a 50-second English demo.</video:description>
+      <video:content_loc>https://www.orz.md/assets/video/pagekin-grayglass-1.5.3-en.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-11-23T20:53:24-08:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
