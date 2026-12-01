@@ -116,7 +116,7 @@
     <div class="project-body shell" id="project-readme">
       <aside class="project-toc" aria-label="页面目录">
         <p>README / 01</p>
-        <nav><a href="#positioning">产品定位</a><a href="#workflow">创作流程</a><a href="#capabilities">核心能力</a><a href="#long-form-continuity">1.5.3 连续性实录</a><a href="#tutorial">1.4.0 写作教程</a><a href="#demo">1.3.2 生成图文</a><a href="#data">模型与数据</a><a href="#install">安装方式</a><a href="#boundaries">当前边界</a><a href="#faq">常见问答</a><a class="readme-source" href="https://github.com/EthanYoQ/Pagekin#readme" target="_blank" rel="noreferrer">阅读原始 README</a></nav>
+        <nav><a href="#positioning">产品定位</a><a href="#manuscript-import">试导入旧稿</a><a href="#workflow">创作流程</a><a href="#capabilities">核心能力</a><a href="#long-form-continuity">1.5.3 连续性实录</a><a href="#tutorial">1.4.0 写作教程</a><a href="#demo">1.3.2 生成图文</a><a href="#data">模型与数据</a><a href="#install">安装方式</a><a href="#boundaries">当前边界</a><a href="#faq">常见问答</a><a class="readme-source" href="https://github.com/EthanYoQ/Pagekin#readme" target="_blank" rel="noreferrer">阅读原始 README</a></nav>
 
       </aside>
 
@@ -129,6 +129,16 @@
           <ul><li><strong>免费的是软件。</strong> Pagekin 按 GPL-3.0 开源，模型需要自行配置，云端调用可能收费。<a href="#faq">查看软件与模型费用</a>。</li><li><strong>本地保存与本地生成是两件事。</strong> 项目资料保存在本机；使用云端模型时，相关提示词和故事上下文会发送给服务商。使用本地 Ollama 需要另行准备模型和服务。<a href="#data">查看模型与数据说明</a>。</li><li><strong>先看一章，再决定是否适合。</strong> <a href="/ai-novel-writer/chapter-blueprint/">章节大纲模板与真实蓝图检查示例</a>展示 1.3.2 的首章规划，正文尚未生成。<a href="#install">安装与配置说明</a>列出开始使用的步骤。</li></ul>
           <blockquote><p>模型提供草稿和建议，作者决定故事方向以及采用哪些内容。</p></blockquote>
           </div>
+        </section>
+
+        <section class="readme-section reveal" id="manuscript-import">
+          <h2>先用两章样稿试导入旧稿</h2>
+          <p>如果小说已经写了几十章，先用一份小样确认书童能识别章名。<a href="night-shift-sample.txt" download>下载《夜班簿》两章 TXT 样稿</a>。</p>
+          <ol>
+            <li>新建一本练习用书，打开导入窗口，选「我的原稿」，再选择下载的 TXT。</li>
+            <li>核对预览。第一章应为「夜班簿」，第二章应为「交班」。只想试分章，可以在这里关闭窗口。确认导入会把两章存为练习书的定稿。</li>
+            <li>另存一份样稿，把两行章名前的「第一章」「第二章」删掉，保留正文，再做一次预览。书童 1.5.3 将这一份识别为一章。整理自己的稿件时，把编号和章名写在同一行，正文从下一行开始。</li>
+          </ol>
         </section>
 
         <section class="readme-section reveal" id="workflow">
