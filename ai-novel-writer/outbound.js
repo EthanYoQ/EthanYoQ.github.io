@@ -19,7 +19,7 @@
     if (parts[1] !== "ethanyoq" || parts[2] !== "pagekin") return;
     const category = !parts[3] ? "repository" : ["releases", "discussions", "issues"].includes(parts[3]) ? parts[3] : "source";
     const query = new URLSearchParams({ page, to: category });
-    fetch("/assets/pagekin-outbound.txt?" + query, {
+    fetch("/ai-novel-writer/outbound.html?" + query, {
       credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store", keepalive: true
     }).catch(() => {});
   }
