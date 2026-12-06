@@ -194,7 +194,9 @@
           <p><a href="/ai-novel-writer/demo/">查看 1.3.0 历史视频：选段续写与改成对话</a>；<a href="/ai-novel-writer/demo/#review-workflow">查看 1.3.0 历史审稿修稿图文</a>。历史素材不代表当前版本界面。</p>
         </section>
 
-        <section class="readme-section reveal" id="data">
+        <section class="readme-section" id="model-cost"><h2>写一章的模型调用要花多少钱？</h2><p>书童桌面版免费。用云端模型时，从服务商价目表抄下同一币种的输入价和输出价，再用一次实际调用记录替换示例 token 数。生成、审稿和重试都可能产生调用。折扣、缓存与税费按服务商账单核对。</p><details><summary>按输入、输出和调用次数估算</summary><form id="model-estimate"><p><label>单次输入 token 数 <input type="number" name="input" min="0" step="1" required value="10000"></label></p><p><label>单次输出 token 数 <input type="number" name="output" min="0" step="1" required value="2000"></label></p><p><label>每百万输入 token 的价格 <input type="number" name="in-price" min="0" step="any" required value=""></label></p><p><label>每百万输出 token 的价格 <input type="number" name="out-price" min="0" step="any" required value=""></label></p><p><label>预计调用次数 <input type="number" name="runs" min="1" step="1" required value="1"></label></p><button>计算本轮预算</button><p role="status"></p></form></details></section>
+<script>document.querySelector("#model-estimate").addEventListener("submit",function(event){event.preventDefault();const f=new FormData(this);const cost=(Number(f.get("input"))*Number(f.get("in-price"))+Number(f.get("output"))*Number(f.get("out-price")))*Number(f.get("runs"))/1e6;this.querySelector("[role=status]").textContent=Number.isFinite(cost)?"预计费用："+Number(cost.toPrecision(6))+"（与所填单价相同的币种）":"请检查数量和价格。";});</script>
+<section class="readme-section reveal" id="data">
           <div><p class="readme-eyebrow">MODELS AND DATA</p><h2>模型由你配置，项目资料默认留在本机。</h2><table class="readme-table"><thead><tr><th>项目</th><th>实际位置或去向</th></tr></thead><tbody><tr><td>小说项目、角色、蓝图、草稿与定稿</td><td>项目目录与本地 SQLite 数据库</td></tr><tr><td>参考资料</td><td>保留在本地项目；选择云端模型时，相关上下文会发送给该服务</td></tr><tr><td>模型协议</td><td>OpenAI-compatible 与 Gemini 原生协议</td></tr><tr><td>API Key</td><td>当前保存在本机用户目录的模型配置文件中</td></tr></tbody></table><p>可接入 OpenAI、DeepSeek、Gemini、Ollama 以及兼容端点。自定义地址并不等于支持任意 HTTP 协议；不同原生协议需要单独适配。</p></div>
 
         </section>
