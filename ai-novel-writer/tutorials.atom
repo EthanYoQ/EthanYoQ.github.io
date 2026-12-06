@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://www.orz.md/ai-novel-writer/tutorials.atom</id>
+  <title>Pagekin writing guides · 书童写作教程</title>
+  <updated>2026-12-06T08:00:00Z</updated>
+  <link href="https://www.orz.md/ai-novel-writer/tutorials.atom" rel="self" />
+  <link href="https://www.orz.md/ai-novel-writer/" />
+  <author>
+    <name>EthanYoQ</name>
+  </author>
+  <entry>
+    <id>https://www.orz.md/ai-novel-writer/demo/</id>
+    <link href="https://www.orz.md/ai-novel-writer/demo/" />
+    <title>书童审稿实录：从意见到合并</title>
+    <updated>2026-12-06T08:00:00Z</updated>
+    <summary>对照四幅原图，判断哪些意见需要核实，再选择要使用的修改。</summary>
+  </entry>
+  <entry>
+    <id>https://www.orz.md/en/ai-novel-writer/chapter-continuity/</id>
+    <link href="https://www.orz.md/en/ai-novel-writer/chapter-continuity/" />
+    <title>Review a two-chapter contradiction</title>
+    <updated>2026-12-06T08:00:00Z</updated>
+    <summary>Trace an object across two chapters and compare a portable reading copy.</summary>
+  </entry>
+  <entry>
+    <id>https://www.orz.md/ai-novel-writer/chapter-blueprint/</id>
+    <link href="https://www.orz.md/ai-novel-writer/chapter-blueprint/" />
+    <title>首章蓝图与可复制模板</title>
+    <updated>2026-12-06T08:00:00Z</updated>
+    <summary>对照首章样例填写目的、行动、阻碍和结果。</summary>
+  </entry>
+  <entry>
+    <id>https://www.orz.md/en/ai-novel-writer/watch/grayglass/</id>
+    <link href="https://www.orz.md/en/ai-novel-writer/watch/grayglass/" />
+    <title>Grayglass desktop recording</title>
+    <updated>2026-12-06T08:00:00Z</updated>
+    <summary>Jump to the chapter blueprint or timeline check and read the transcript.</summary>
+  </entry>
+  <entry>
+    <id>https://www.orz.md/ai-novel-writer/watch/selection-tools/</id>
+    <link href="https://www.orz.md/ai-novel-writer/watch/selection-tools/" />
+    <title>选段续写与改成对话</title>
+    <updated>2026-12-06T08:00:00Z</updated>
+    <summary>32 秒中文实录展示选段、预览和应用。</summary>
+  </entry>
+</feed>
