@@ -154,6 +154,8 @@
         </section>
 
         <details><summary>Follow new and revised walkthroughs</summary><p><a href="/ai-novel-writer/tutorials.atom">Subscribe to the Pagekin tutorial feed</a> in your feed reader. It covers writing walkthroughs and desktop recordings.</p></details>
+<details id="ollama-proof"><summary>What did a small local model actually do in Pagekin?</summary><p>In a Windows test of the 1.5.3 editor’s inline rewrite path, a local Qwen2.5 0.5B Q4_K_M model was served by Ollama 0.40.19 through its OpenAI-compatible API. Model discovery and the chat completion both returned HTTP 200. The completion used 217 input tokens and 25 output tokens.</p><p>The task was to turn two sentences about a ferry receipt into dialogue. The model rewrote the first as a question but left the second as indirect speech. A working connection does not guarantee a complete rewrite. For a comparable check, try two sentences in a practice book and inspect both before applying. This test exercised the release code path, without driving the desktop interface. <a href="#ollama-setup">See the local setup instructions</a>.</p></details>
+<details id="compare-releases"><summary>What changed between the version in the import demo and 1.5.4?</summary><p>The two import preview screenshots were made with 1.5.3. To audit what changed after that test, <a href="https://github.com/EthanYoQ/Pagekin/compare/v1.5.3...v1.5.4">compare the release tags on GitHub</a>. The comparison shows the source changes. The <a href="https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.4">1.5.4 release notes</a> explain the effect on existing projects and provide the matching installers.</p></details>
 <section class="readme-section reveal" id="faq">
 
           <div>
