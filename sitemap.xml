@@ -1,12 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://www.orz.md/</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://www.orz.md/ai-novel-writer/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://www.orz.md/en/ai-novel-writer/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://www.orz.md/en/ai-novel-writer/chapter-continuity/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.orz.md/en/ai-novel-writer/chapter-continuity/</loc><lastmod>2026-12-06</lastmod><image:image><image:loc>https://www.orz.md/assets/shots/pagekin-continuity-1.4.0/01-finalized.webp</image:loc></image:image>
+<image:image><image:loc>https://www.orz.md/assets/shots/pagekin-continuity-1.4.0/02-confirmed-facts.webp</image:loc></image:image>
+<image:image><image:loc>https://www.orz.md/assets/shots/pagekin-continuity-1.4.0/03-context.webp</image:loc></image:image>
+<image:image><image:loc>https://www.orz.md/assets/shots/pagekin-continuity-1.4.0/04-review.webp</image:loc></image:image>
+<image:image><image:loc>https://www.orz.md/assets/shots/pagekin-continuity-1.4.0/05-select.webp</image:loc></image:image>
+<image:image><image:loc>https://www.orz.md/assets/shots/pagekin-continuity-1.4.0/07-edit.webp</image:loc></image:image>
+<image:image><image:loc>https://www.orz.md/assets/shots/pagekin-continuity-1.4.0/08-saved.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://www.orz.md/ai-novel-writer/demo/</loc><lastmod>2026-12-06</lastmod>
-  </url>
+  <image:image><image:loc>https://www.orz.md/assets/shots/pagekin-review-1.3.0-a-review-report.png</image:loc></image:image>
+<image:image><image:loc>https://www.orz.md/assets/shots/pagekin-review-1.3.0-b-items-ticked.png</image:loc></image:image>
+<image:image><image:loc>https://www.orz.md/assets/shots/pagekin-review-1.3.0-c-merge-diff.png</image:loc></image:image>
+<image:image><image:loc>https://www.orz.md/assets/shots/pagekin-review-1.3.0-d-merged.png</image:loc></image:image>
+</url>
   <url>
     <loc>https://www.orz.md/ai-novel-writer/watch/selection-tools/</loc><lastmod>2026-12-06</lastmod>
     <video:video>
@@ -33,7 +44,8 @@
     </video:video>
   </url>
   <url><loc>https://www.orz.md/whisper-input/</loc><lastmod>2026-10-02</lastmod></url>
-  <url><loc>https://www.orz.md/ai-novel-writer/chapter-blueprint/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.orz.md/ai-novel-writer/chapter-blueprint/</loc><lastmod>2026-12-06</lastmod><image:image><image:loc>https://www.orz.md/assets/shots/pagekin-ai-sample-1.3.2/04-blueprint-zh.jpg</image:loc></image:image>
+</url>
   <url>
     <loc>https://www.orz.md/en/ai-novel-writer/watch/grayglass/</loc><lastmod>2026-12-06</lastmod>
     <video:video>
