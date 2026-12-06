@@ -143,7 +143,55 @@
           </ol>
         </section>
 
-        <section class="readme-section reveal" id="workflow">
+        <details id="txt-encoding"><summary>旧稿 TXT 导入前先检查乱码，另存 UTF-8 副本</summary><p>选择不超过 4 MiB 的纯文本稿件，工具只在浏览器内读取。先看开头几行，确认汉字和标点正确后再下载副本。保留原文件。</p>
+<form id="encoding-form"><p><label>本机 TXT <input type="file" accept=".txt,text/plain" name="draft" required></label></p><p><label>原文件编码 <select name="encoding"><option value="auto">按 BOM 或严格 UTF-8 检查</option><option value="gb18030">GB18030 / 常见中文 Windows ANSI</option><option value="utf-16le">UTF-16 小端</option><option value="utf-16be">UTF-16 大端</option></select></label></p><button>检查并预览</button><p role="status"></p><pre style="white-space:pre-wrap;overflow-wrap:anywhere" hidden></pre><a hidden download="manuscript-utf8.txt">另存 UTF-8 工作副本</a></form></details>
+<script>
+(() => {
+  const form = document.getElementById("encoding-form");
+  const status = form.querySelector("[role=status]");
+  const preview = form.querySelector("pre");
+  const download = form.querySelector("a");
+  let revision = 0;
+  let objectUrl;
+  function reset() {
+    revision++;
+    if (objectUrl) URL.revokeObjectURL(objectUrl);
+    objectUrl = undefined;
+    download.removeAttribute("href");
+    download.hidden = preview.hidden = true;
+    preview.textContent = status.textContent = "";
+  }
+  form.addEventListener("change", reset);
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    reset();
+    const generation = revision;
+    const file = form.elements.draft.files[0];
+    if (!file || !file.size || file.size > 4 * 1024 * 1024) {
+      status.textContent = "请选择非空且不超过 4 MiB 的纯文本文件。"; return;
+    }
+    try {
+      const bytes = new Uint8Array(await file.arrayBuffer());
+      if (generation !== revision) return;
+      let encoding = form.elements.encoding.value;
+      if (encoding === "auto") {
+        encoding = bytes[0] === 255 && bytes[1] === 254 ? "utf-16le" :
+          bytes[0] === 254 && bytes[1] === 255 ? "utf-16be" : "utf-8";
+      }
+      const text = new TextDecoder(encoding, {fatal:true}).decode(bytes);
+      if (!text.length || text.includes(String.fromCharCode(0))) throw Error();
+      preview.textContent = text.slice(0, 600).split(/\r?\n/).slice(0, 4).join("\n");
+      preview.hidden = false;
+      objectUrl = URL.createObjectURL(new Blob([text], {type:"text/plain;charset=utf-8"}));
+      download.href = objectUrl; download.hidden = false;
+      status.textContent = "已按 " + encoding.toUpperCase() + " 读取。请先人工核对预览。";
+    } catch {
+      if (generation === revision) status.textContent = "无法按所选编码读取。请确认是纯文本，或手动选择已知编码重试。";
+    }
+  });
+})();
+</script>
+<section class="readme-section reveal" id="workflow">
           <div><p class="readme-eyebrow">TRACEABLE FLOW</p><h2>从故事前提，一直走到下一章的上下文。</h2><ol class="workflow-list"><li><strong>建立创作前提</strong><span>保存作品方向、关键矛盾和作者已经确认的原稿。</span></li><li><strong>组织角色与世界观</strong><span>把人物、关系、规则和知识资料放回项目内部。</span></li><li><strong>拆成大纲与章节蓝图</strong><span>让每一章有明确目标，而不是仅依赖一段临时提示词。</span></li><li><strong>生成或导入章节草稿</strong><span>围绕当前章节资料调用本地或云端模型。</span></li><li><strong>审稿、修稿、人工确认</strong><span>审稿意见可编辑和取舍，修订稿由作者决定是否合并。</span></li><li><strong>形成定稿并继续</strong><span>定稿进入后续章节的连续性上下文。</span></li></ol></div>
 
         </section>
