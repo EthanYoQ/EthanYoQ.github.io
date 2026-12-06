@@ -47,18 +47,20 @@
         <track kind="captions" src="/assets/video/pagekin-grayglass-1.5.3-en.vtt" srclang="en" label="English">
         <a href="/assets/video/pagekin-grayglass-1.5.3-en.mp4">Open the MP4 video</a>
       </video>
-    </figure>
+    <figcaption>At 0:32 the demo checks the timeline. <a href="https://github.com/EthanYoQ/Pagekin/blob/v1.5.4/docs/assets/readme/screens/en/timeline.webp">Open the full-size English timeline reference</a> to inspect its layout. The reference is from the 1.5.4 repository.</figcaption>
+</figure>
     <div class="watch-copy">
       <p>A brass key, locker nine and an envelope with Mara’s name on it. Watch the author turn those clues into a chapter goal in the English edition of Pagekin 1.5.3.</p>
       <dl>
-        <dt>0:15 · Story setup</dt><dd>Give Mara a goal and decide what the reader should know about her search.</dd>
-        <dt>0:25 · Chapter blueprint</dt><dd>Set the goal for chapter two. Mara reaches the archive and opens locker nine.</dd>
-        <dt>0:32 · Timeline check</dt><dd>Pagekin reports no conflicts through chapter two for this outline.</dd>
-        <dt>0:38 · Manuscript editor</dt><dd>Read the scene before deciding whether it needs another review.</dd>
+        <dt id="at-15"><a href="#at-15" data-seconds="15">0:15 · Story setup</a></dt><dd>Give Mara a goal and decide what the reader should know about her search.</dd>
+        <dt id="at-25"><a href="#at-25" data-seconds="25">0:25 · Chapter blueprint</a></dt><dd>Set the goal for chapter two. Mara reaches the archive and opens locker nine.</dd>
+        <dt id="at-32"><a href="#at-32" data-seconds="32">0:32 · Timeline check</a></dt><dd>Pagekin reports no conflicts through chapter two for this outline.</dd>
+        <dt id="at-38"><a href="#at-38" data-seconds="38">0:38 · Manuscript editor</a></dt><dd>Read the scene before deciding whether it needs another review.</dd>
       </dl>
       <p><a href="/en/ai-novel-writer/chapter-continuity/#checklist">Try the chapter continuity checklist</a> · <a href="https://github.com/EthanYoQ/Pagekin">Explore Pagekin on GitHub</a> · <a href="https://www.youtube.com/watch?v=8CJ762OUbUI">Watch on YouTube</a></p>
     </div>
   <p>Try it with your own scene: <a href="/en/ai-novel-writer/workbench/timeline-order/">Check scene chronology</a> · <a href="/en/ai-novel-writer/workbench/scene-blueprint/">Build a scene card</a> · <a href="/en/ai-novel-writer/workbench/">All exercises</a></p>
 </main>
+<script>function seekChapter(){const t=document.getElementById(location.hash.slice(1))?.querySelector("[data-seconds]");if(t) document.querySelector("video").currentTime=Number(t.dataset.seconds)}window.addEventListener("hashchange",seekChapter);document.querySelector("video").addEventListener("loadedmetadata",seekChapter);</script>
 </body>
 </html>
