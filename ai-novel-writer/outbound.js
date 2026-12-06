@@ -38,11 +38,18 @@
     const parts = link.pathname.toLowerCase().split("/");
     if (parts[1] !== "ethanyoq" || parts[2] !== "pagekin") return;
     const category = !parts[3] ? "repository" : ["releases", "discussions", "issues"].includes(parts[3]) ? parts[3] : "source";
+    send(category);
+  }
+  function send(category) {
     const query = new URLSearchParams({ page, to: category });
     fetch("/ai-novel-writer/outbound.html?" + query, {
       credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store", keepalive: true
     }).catch(() => {});
   }
+  document.addEventListener("submit", (event) => {
+    if (event.isTrusted && event.target.matches('#issue-search form') &&
+        event.target.action === "https://github.com/EthanYoQ/Pagekin/issues") send("issues");
+  }, true);
   document.addEventListener("click", report, true);
   document.addEventListener("auxclick", report, true);
 })();
