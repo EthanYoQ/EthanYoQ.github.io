@@ -20,7 +20,19 @@
 </head>
 <body>
   <header class="site-header"><nav class="nav shell" aria-label="主导航"><a class="brand" href="/"><span class="brand-name">Ethan</span><span class="brand-slash">/</span><span class="brand-lab">AI LAB</span></a><div class="nav-links"><span class="language-switch"><a lang="en" href="/en/ai-novel-writer/#english-demo">English demo</a></span><a href="/ai-novel-writer/#long-form-continuity">1.5.3 连续性实录</a><a href="https://github.com/EthanYoQ/Pagekin">GitHub</a></div></nav></header>
-  <main><div class="watch-shell"><div class="watch-copy"><p class="project-breadcrumb"><a href="/">Ethan AI Lab</a> / <a href="/ai-novel-writer/">书童 Pagekin</a> / 历史演示</p><h1>AI 小说审稿与改稿演示</h1><p>这页记录两次书童 Pagekin 1.3.0 的真实操作。先看 32 秒选段续写或改成对话，再看如何挑选审稿意见、核对修订和确认合并。 样例为独立虚构作品《雾港第七夜》，配音使用作者授权的 Ethan AI 音色。</p><p><a href="#review-workflow">跳到审稿与修稿图解</a> · <a href="https://github.com/EthanYoQ/Pagekin/discussions/531">在 GitHub 对照原始审稿截图</a> · <a href="/ai-novel-writer/#long-form-continuity">查看 1.5.3 人物与伏笔连续性实录</a></p></div><figure class="watch-player"><video controls playsinline preload="metadata" poster="/assets/shots/pagekin-selection-1.3.0.jpg"><source src="/assets/video/pagekin-selection-1.3.0-zh.mp4" type="video/mp4">你的浏览器不支持 HTML5 视频。</video><figcaption><a href="/ai-novel-writer/watch/selection-tools/">在独立观看页播放这段 32 秒实录</a></figcaption></figure><section class="watch-copy"><h2>怎样只修改一段小说正文</h2><ol><li>在正文中选中要处理的段落，打开选段工具。</li><li>选择续写，查看生成的预览，再决定是否替换原文。</li><li>需要调整表达时，选择改成对话，检查角色说话是否符合原意。</li><li>确认结果后再应用；不合适的生成内容无需接受。</li></ol><p>演示前需要配置可用模型。本片剪短了模型等待时间，32 秒是视频长度，不是生成耗时。</p><h2>这次演示展示了什么</h2><p>0–12.5 秒是选段续写与预览，12.5–23.5 秒是改成对话与预览，23.5 秒后是源码入口。它展示局部修改，不代表整本小说可无人检查地自动完成。</p><p>书童软件开源免费。云端模型调用可能收费；使用云端模型时，相关正文会发送给所配置的服务商。</p><p>如果实际使用后觉得有帮助，欢迎到 <a href="https://github.com/EthanYoQ/Pagekin">GitHub 点 Star</a> 支持维护，下载不以 Star 为条件。</p></section>
+  <main><div class="watch-shell"><div class="watch-copy"><p class="project-breadcrumb"><a href="/">Ethan AI Lab</a> / <a href="/ai-novel-writer/">书童 Pagekin</a> / 历史演示</p><h1>AI 小说审稿与改稿演示</h1><p>这页记录两次书童 Pagekin 1.3.0 的真实操作。先看 32 秒选段续写或改成对话，再看如何挑选审稿意见、核对修订和确认合并。 样例为独立虚构作品《雾港第七夜》，配音使用作者授权的 Ethan AI 音色。</p><section id="review-evidence" aria-labelledby="review-evidence-title">
+  <h2 id="review-evidence-title">先对照审稿前后发生了什么</h2>
+  <dl>
+    <dt>报告出来时</dt><dd>先区分五条建议和原文能证实的问题。报告里的「复验：未验证」仍要人工核对。</dd>
+    <dt>发给模型修稿时</dt><dd>截图显示选了四项。对照差异页，核对每段是保留原稿、采用修稿，还是手动改。</dd>
+    <dt>合并完成时</dt><dd>最后一张图显示章节仍待定稿。用原讨论的四张截图逐步核实。</dd>
+  </dl>
+  <div class="watch-actions">
+    <a class="button button-primary" href="https://github.com/EthanYoQ/Pagekin/discussions/531">打开 GitHub 原始审稿截图</a>
+    <a class="button button-ghost" href="#review-workflow">看本页四步图解</a>
+  </div>
+  <p><a href="/ai-novel-writer/#long-form-continuity">查看 1.5.3 人物与伏笔连续性实录</a></p>
+</section></div><figure class="watch-player"><video controls playsinline preload="metadata" poster="/assets/shots/pagekin-selection-1.3.0.jpg"><source src="/assets/video/pagekin-selection-1.3.0-zh.mp4" type="video/mp4">你的浏览器不支持 HTML5 视频。</video><figcaption><a href="/ai-novel-writer/watch/selection-tools/">在独立观看页播放这段 32 秒实录</a></figcaption></figure><section class="watch-copy"><h2>怎样只修改一段小说正文</h2><ol><li>在正文中选中要处理的段落，打开选段工具。</li><li>选择续写，查看生成的预览，再决定是否替换原文。</li><li>需要调整表达时，选择改成对话，检查角色说话是否符合原意。</li><li>确认结果后再应用；不合适的生成内容无需接受。</li></ol><p>演示前需要配置可用模型。本片剪短了模型等待时间，32 秒是视频长度，不是生成耗时。</p><h2>这次演示展示了什么</h2><p>0–12.5 秒是选段续写与预览，12.5–23.5 秒是改成对话与预览，23.5 秒后是源码入口。它展示局部修改，不代表整本小说可无人检查地自动完成。</p><p>书童软件开源免费。云端模型调用可能收费；使用云端模型时，相关正文会发送给所配置的服务商。</p><p>如果实际使用后觉得有帮助，欢迎到 <a href="https://github.com/EthanYoQ/Pagekin">GitHub 点 Star</a> 支持维护，下载不以 Star 为条件。</p></section>
 <section class="watch-copy" id="review-workflow" aria-labelledby="review-heading">
 <p>用自己的场景试做：<a href="/ai-novel-writer/workbench/revision-comparison/">逐段核对修改</a> · <a href="/ai-novel-writer/workbench/revision-brief/">整理本轮修稿单</a> · <a href="/ai-novel-writer/workbench/">全部练习</a></p>
 <details><summary>准备试一次审稿，该先核对什么？</summary><p>在稿件里找出需要核实的句子，对照上一章的人物状态，再决定采纳或保留建议。<a href="https://github.com/EthanYoQ/Pagekin/discussions/531">打开原始四幅截图，核对从勾选意见到确认合并的区别</a>。</p></details>
