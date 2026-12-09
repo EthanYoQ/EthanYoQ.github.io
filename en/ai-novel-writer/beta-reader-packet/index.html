@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create a spoiler-free beta reader packet for a novel | Pagekin</title>
+  <meta name="description" content="Assemble a first-read brief and separate author notes. Download the reader version without the private answer key or planned reveal.">
+  <link rel="canonical" href="https://www.orz.md/en/ai-novel-writer/beta-reader-packet/">
+  <link rel="alternate" hreflang="en" href="https://www.orz.md/en/ai-novel-writer/beta-reader-packet/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.orz.md/ai-novel-writer/beta-reader-packet/">
+  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css">
+  <script defer src="/ai-novel-writer/outbound.js"></script>
+  <script defer src="/ai-novel-writer/author-entry.js"></script>
+</head>
+<body>
+<nav><a href="/en/ai-novel-writer/">Pagekin</a><a href="/ai-novel-writer/beta-reader-packet/" lang="zh-CN">中文</a></nav>
+<main id="beta-reader-packet">
+<h1>Create a spoiler-free beta reader packet for a novel</h1>
+<p>Give the reader a clear job while preserving the first-read experience. Everything you type stays in this tab. The tool formats Markdown locally and keeps the author notes separate.</p>
+<form id="reader-form">
+<label for="packet-title">Working title</label><input id="packet-title" maxlength="140" required>
+<label for="reader-excerpt">Excerpt or excerpt link intended for the reader</label><textarea id="reader-excerpt" rows="6" required></textarea>
+<label for="reader-tasks">Questions for the reader</label><textarea id="reader-tasks" rows="4" required placeholder="Where did you first suspect someone was lying?"></textarea>
+<label for="author-key">Private notes and intended reveal</label><textarea id="author-key" rows="4"></textarea>
+<div class="controls"><button type="submit">Download reader packet</button><button id="save-key" type="button">Download private notes</button></div>
+<p id="packet-status" role="status"></p></form>
+<h2>Turn reader feedback into revision</h2><p>Ask for the page or sentence that caused each reaction. Record where a reader was confused before giving your explanation. Decide whether the next edit changes setup, wording or the timing of a reveal.</p>
+<p><a class="action" href="https://github.com/EthanYoQ/Pagekin/discussions/991">See a real revision comparison in the Pagekin repository</a></p>
+</main>
+</body>
+</html>

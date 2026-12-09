@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check where an AI writing workflow sends your draft | Pagekin</title>
+  <meta name="description" content="Audit default, stage, embedding and reranking model settings before importing a private manuscript into Pagekin.">
+  <link rel="canonical" href="https://www.orz.md/en/ai-novel-writer/private-draft-models/">
+  <link rel="alternate" hreflang="en" href="https://www.orz.md/en/ai-novel-writer/private-draft-models/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.orz.md/ai-novel-writer/private-draft-models/">
+  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css">
+  <script defer src="/ai-novel-writer/outbound.js"></script>
+  <script defer src="/ai-novel-writer/author-entry.js"></script>
+</head>
+<body>
+<nav><a href="/en/ai-novel-writer/">Pagekin</a><a href="/ai-novel-writer/private-draft-models/" lang="zh-CN">中文</a></nav>
+<main id="private-draft-models">
+<h1>Check where an AI writing workflow sends your draft</h1>
+<p>Select the endpoint location you confirmed for each profile. Check the routes actually used by your book first. The planner asks for no manuscript text, passwords or endpoint addresses.</p>
+<h2>Check the settings that can carry manuscript context</h2>
+<div id="route-fields"></div><p id="route-result" role="status"></p>
+<h2>Confirm with a public practice book</h2><ol><li>Open Settings → AI Models and check the default model. Inspect model overrides for your writing and review stages.</li><li>Inspect embedding and reranking separately. Import can send text passages to an embedding profile. Retrieval can send the query and selected passages to a reranker. Check which profile supplies fallback when a dedicated one is absent.</li><li>Use an invented paragraph to test the path you need. If you enable a connected WebDAV backup, that is a separate transfer.</li></ol>
+<p><a href="https://github.com/EthanYoQ/Pagekin/wiki/Recover-a-model-connection">Read the model protocol and connection guide</a></p>
+<p><a class="action" href="https://github.com/EthanYoQ/Pagekin/blob/master/README_en.md#where-is-my-data-stored">Read Pagekin’s source and data-handling notes</a></p>
+</main>
+</body>
+</html>

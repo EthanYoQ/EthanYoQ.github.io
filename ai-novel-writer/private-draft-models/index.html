@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>导入私密小说前，检查哪些 AI 设置会发送稿件 | Pagekin</title>
+  <meta name="description" content="核对书童的默认模型、分阶段模型、向量模型和重排模型。检查设置就能看到哪些写作环节可能把上下文送到外部。">
+  <link rel="canonical" href="https://www.orz.md/ai-novel-writer/private-draft-models/">
+  <link rel="alternate" hreflang="en" href="https://www.orz.md/en/ai-novel-writer/private-draft-models/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.orz.md/ai-novel-writer/private-draft-models/">
+  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css">
+  <script defer src="/ai-novel-writer/outbound.js"></script>
+  <script defer src="/ai-novel-writer/author-entry.js"></script>
+</head>
+<body>
+<nav><a href="/ai-novel-writer/">Pagekin</a><a href="/en/ai-novel-writer/private-draft-models/" lang="en">English</a></nav>
+<main id="private-draft-models">
+<h1>导入私密小说前，检查哪些 AI 设置会发送稿件</h1>
+<p>选择你已核实的模型端点位置。检查你这本书确实用到的环节。检查表无需填写稿件、帐号密码或端点地址。</p>
+<h2>核对可能发送正文或查询上下文的设置</h2>
+<div id="route-fields"></div><p id="route-result" role="status"></p>
+<h2>先用公开练习稿验证</h2><ol><li>在「设置 → AI 模型」查看默认模型，再检查写作和审稿是否使用独立的阶段模型。</li><li>单独检查向量和重排模型。资料导入可将段落发给向量模型，检索可将查询和候选片段发给重排模型。未配置时，核对实际回退档案。</li><li>先用虚构文字试一次操作。如果启用了 WebDAV 云备份，单独确认备份是否上传。</li></ol>
+<p><a href="https://github.com/EthanYoQ/Pagekin/wiki/Recover-a-model-connection">查看书童模型协议与连接排查说明</a></p>
+<p><a class="action" href="https://github.com/EthanYoQ/Pagekin/blob/master/README_zh.md">查看书童源码及数据存放说明</a></p>
+</main>
+</body>
+</html>

@@ -1,5 +1,11 @@
 (() => {
   const pages = new Map([
+    ["/ai-novel-writer/chapter-file-assembler/", "chapter-file-assembler-zh"],
+    ["/ai-novel-writer/private-draft-models/", "private-draft-models-zh"],
+    ["/ai-novel-writer/beta-reader-packet/", "beta-reader-packet-zh"],
+    ["/en/ai-novel-writer/chapter-file-assembler/", "chapter-file-assembler-en"],
+    ["/en/ai-novel-writer/private-draft-models/", "private-draft-models-en"],
+    ["/en/ai-novel-writer/beta-reader-packet/", "beta-reader-packet-en"],
     ["/ai-novel-writer/workbench/heading-audit/", "heading-audit-zh"],
     ["/ai-novel-writer/workbench/number-headings/", "number-headings-zh"],
     ["/ai-novel-writer/workbench/scene-blueprint/", "scene-blueprint-zh"],

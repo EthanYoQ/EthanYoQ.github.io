@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>制作不剧透的小说试读包，另存作者底稿 | Pagekin</title>
+  <meta name="description" content="把试读片段、反馈问题和作者私密答案分别准备好，在本地下载独立的 Markdown 文件。">
+  <link rel="canonical" href="https://www.orz.md/ai-novel-writer/beta-reader-packet/">
+  <link rel="alternate" hreflang="en" href="https://www.orz.md/en/ai-novel-writer/beta-reader-packet/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.orz.md/ai-novel-writer/beta-reader-packet/">
+  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css">
+  <script defer src="/ai-novel-writer/outbound.js"></script>
+  <script defer src="/ai-novel-writer/author-entry.js"></script>
+</head>
+<body>
+<nav><a href="/ai-novel-writer/">Pagekin</a><a href="/en/ai-novel-writer/beta-reader-packet/" lang="en">English</a></nav>
+<main id="beta-reader-packet">
+<h1>制作不剧透的小说试读包，另存作者底稿</h1>
+<p>让试读者知道该反馈什么，同时保留第一次读到伏笔时的真实反应。文字只留在本页，作者答案单独导出。</p>
+<form id="reader-form">
+<label for="packet-title">暂定书名</label><input id="packet-title" maxlength="140" required>
+<label for="reader-excerpt">给试读者的片段或链接</label><textarea id="reader-excerpt" rows="6" required></textarea>
+<label for="reader-tasks">希望试读者回答的问题</label><textarea id="reader-tasks" rows="4" placeholder="你第一次怀疑谁在说谎，是读到哪句话时？" required></textarea>
+<label for="author-key">作者私密笔记和预定揭晓</label><textarea id="author-key" rows="4"></textarea>
+<div class="controls"><button type="submit">下载试读包</button><button id="save-key" type="button">下载作者私密笔记</button></div>
+<p id="packet-status" role="status"></p></form>
+<h2>把试读反馈转成修改</h2><p>请试读者指出引发反应的句子或页码。先记下读者在哪里疑惑，再解释自己的用意。回到稿件里判断该改铺垫、措辞，还是揭晓时机。</p>
+<p><a class="action" href="https://github.com/EthanYoQ/Pagekin/discussions/531">看书童仓库里的真实审稿和修稿对照</a></p>
+</main>
+</body>
+</html>
