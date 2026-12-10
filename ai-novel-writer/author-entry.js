@@ -40,6 +40,7 @@
         }
         list.append(row);
       });
+      byId("import-proof").hidden = true;
       build.disabled = chapters.length === 0;
       if (focus) {
         const nextRow = list.children[focus.index];
@@ -98,6 +99,8 @@
         const heading = zh ? `第${index + 1}章 ${title}` : `Chapter ${index + 1}: ${title}`;
         return heading + "\n\n" + text;
       }).join("\n\n");
+      byId("import-proof").hidden = false;
+      byId("built-count").textContent = String(chapters.length);
       download(draft + "\n", "numbered-manuscript.txt", "text/plain;charset=utf-8");
     });
   }
@@ -127,6 +130,15 @@
         const matches = choices.filter((choice) => choice.value === value).map((choice) => choice.name);
         if (matches.length) summary.push(prefix + " · " + matches.join(zh ? "、" : ", "));
       }
+      const has = (route) => choices.some((choice) => choice.value === route);
+      const documentation = byId("route-help");
+      const remote = has("remote") || has("unknown");
+      documentation.href = remote
+        ? "https://github.com/EthanYoQ/Pagekin/blob/master/" + (zh ? "README.md" : "README_en.md")
+        : "https://github.com/EthanYoQ/Pagekin/wiki/Recover-a-model-connection";
+      documentation.textContent = remote
+        ? (zh ? "在仓库核对模型与数据说明，然后查明未确认的配置" : "Check model and data handling in the repository before using an unpublished draft")
+        : (zh ? "用仓库中的连接排查步骤测试已配置的服务" : "Test the configured endpoint with the repository connection walkthrough");
       result.textContent = summary.length ? summary.join("｜") :
         (zh ? "按你填写的结果，已核实的在用模型都在本机。仍需用练习稿确认实际配置和路径。" :
         "By your entries, active checked routes stay on this device. Verify the actual configuration with a practice text.");
@@ -163,6 +175,13 @@
         status.textContent = h[4];
         return;
       }
+      const secret = value("spoiler-phrase").toLowerCase();
+      if (secret && [title(), excerpt, questions].some((part) => part.toLowerCase().includes(secret))) {
+        status.textContent = zh ? "试读版含有你指定的剧透词。请修改试读内容或清空检查词后再导出。" : "Your spoiler phrase appears in the reader copy. Edit the copy or clear the check phrase to export.";
+        byId("reader-next").hidden = true;
+        return;
+      }
+      byId("reader-next").hidden = false;
       status.textContent = "";
       download(`# ${title()} · ${h[0]}\n\n## ${h[1]}\n\n${excerpt}\n\n## ${h[2]}\n\n${questions}\n`,
         "reader-packet.md", "text/markdown;charset=utf-8");
