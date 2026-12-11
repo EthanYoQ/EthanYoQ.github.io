@@ -1,0 +1,220 @@
+<!-- Template for / and /en/. Edit this file and i18n.js, then run: python3 tools/build-home.py -->
+<!doctype html>
+<html lang="<!--BUILD:LANG-->">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<!--BUILD:HEAD-->
+  <link rel="icon" href="/assets/brand/ethan.png" type="image/png">
+  <link rel="preload" href="/assets/fonts/kai-display.woff2?v=20261211-seo" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/smiley-display.woff2?v=20261211-seo" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/brand/ethan.png" as="image">
+  <link rel="stylesheet" href="/home.css?v=20261211-seo">
+  <script>document.documentElement.classList.add('js');</script>
+<!--BUILD:JSONLD-->
+<style>html:lang(en) [data-media-language="zh"],html:lang(zh) [data-media-language="en"]{display:none!important}html:lang(en) .pagekin-english-link{display:none}</style>
+</head>
+<body>
+  <a class="skip-link" href="#work" data-i18n="skip">跳到作品</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="主导航" data-i18n-aria="navLabel">
+      <a class="brand" href="#top" aria-label="EthanYoQ 首页" data-i18n-aria="brandLabel"><span class="brand-name">EthanYoQ</span></a>
+      <div class="nav-links">
+        <a href="#work" data-i18n="navWork">全部作品</a>
+        <a href="#about" data-i18n="navAbout">关于我</a>
+        <a href="#faq" data-i18n="navFaq">常见问答</a>
+        <!--BUILD:LANGSWITCH-->
+        <a href="https://github.com/EthanYoQ" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="sky">
+      <canvas id="snow" aria-hidden="true"></canvas>
+      <div class="sky-copy reveal">
+        <span class="pill">orz.md<span aria-hidden="true">·</span><span data-i18n="heroRole">独立 AI 工具开发者</span></span>
+        <h1><span class="greet" data-font="kai" data-i18n="heroGreet">嗨，我是 Ethan。</span><em data-font="kai" data-i18n="heroSub">这是一个 AI 从业者的试验田。</em></h1>
+        <p class="lead" data-i18n="heroLead">我把真实工作中的重复步骤，做成可以下载、可以验证、也可以一起改进的 AI 工具。这里记录每一件作品为什么做、现在能做什么，以及它如何真实运行。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/EthanYoQ" target="_blank" rel="noreferrer"><span class="icon i-github" aria-hidden="true"></span><span data-i18n="visitGithub">访问 GitHub</span></a>
+          <a class="button button-ghost" href="#work"><span data-i18n="viewWork">查看我的作品</span><span class="icon i-arrow-down" aria-hidden="true"></span></a>
+        </div>
+        <ul class="hero-facts">
+          <li data-i18n="heroFact1">开源透明，免费使用</li>
+          <li data-i18n="heroFact2">云端与本地模型自选</li>
+          <li data-i18n="heroFact3">真实界面与操作记录</li>
+        </ul>
+      </div>
+      <div class="husky-wrap" id="hw">
+        <div class="bubble" id="bubble" data-font="kai" aria-hidden="true">orz</div>
+        <div class="husky" id="husky"><img src="/assets/brand/ethan.png" alt="Ethan 的头像：戴墨镜的哈士奇" data-i18n-alt="avatarAlt" width="460" height="460" fetchpriority="high"></div>
+        <a class="orb o1" href="#novel" aria-label="书童 Pagekin"><img src="/assets/icons/pagekin-icon-256.png" alt="" width="80" height="80"></a>
+        <a class="orb o2" href="#invoice" aria-label="InvoiceFlowAI"><img src="/assets/icons/invoiceflowai.png" alt="" width="80" height="80"></a>
+        <a class="orb o3" href="#whisper" aria-label="Whisper Input"><img src="/assets/icons/whisper-input.png" alt="" width="64" height="64"></a>
+      </div>
+      <div class="marquee" aria-hidden="true"><div class="track" id="track" data-font="smiley">
+        <span>书童 Pagekin<i></i>InvoiceFlowAI<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
+        <span>书童 Pagekin<i></i>InvoiceFlowAI<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
+        <span>书童 Pagekin<i></i>InvoiceFlowAI<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
+        <span>书童 Pagekin<i></i>InvoiceFlowAI<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
+      </div></div>
+    </section>
+
+    <div class="fields" id="work">
+      <article class="field novel" id="novel">
+        <div class="copy">
+          <span class="tag"><b data-font="smiley">01</b><span data-i18n="tagFlagship">主力作品</span></span>
+          <div class="poster" data-font="smiley" data-i18n-html="posterNovel" aria-hidden="true">AI 写<br>长篇</div>
+          <h2 data-i18n="novelTitle">书童 Pagekin，把设定、章节和修稿放在同一个项目。</h2>
+          <p data-i18n="novelBody">书童 Pagekin（原 AI Novel Writer）是免费开源的 AI 小说写作桌面软件。整理人物和设定，生成一章草稿，再选择审稿建议并逐段确认修改。模型需要自行配置，云端费用另计。下方为 1.3.2 中文实际截图，展示虚构样例《雾港来信》的 8 位角色。角色由 AI 生成，作者在角色提议中确认采用。</p>
+          <ul class="chips"><li data-i18n="novelFeature1">自主生成大纲与场景蓝图</li><li data-i18n="novelFeature2">人物与世界观资料</li><li data-i18n="novelFeature3">云端/本地双支持与审稿闭环</li></ul>
+          <div class="actions">
+            <a class="btn fill" href="/ai-novel-writer/" data-pagekin-product><span data-i18n="learnProject">了解这个作品</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
+            <a class="btn line pagekin-english-link" href="/en/ai-novel-writer/" hreflang="en"><span>Pagekin 英文官网</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
+            <a class="btn line" href="/ai-novel-writer/#demo" data-pagekin-guide><span class="icon i-arrow-right" aria-hidden="true"></span><span data-i18n="pagekinGuideLabel">查看 1.3.2 图文</span></a>
+            <a class="btn line" href="https://github.com/EthanYoQ/Pagekin" target="_blank" rel="noreferrer"><span data-i18n="viewSource">查看源码</span><span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+          </div>
+          <p data-media-language="zh"><a href="/ai-novel-writer/demo/">书童 Pagekin 审稿与改稿实录</a> · <a href="/en/ai-novel-writer/chapter-continuity/" lang="en" hreflang="en">Pagekin chapter continuity tutorial</a></p>
+          <p data-media-language="en"><a href="/en/ai-novel-writer/watch/grayglass/">Watch the 50-second Grayglass demo</a> · <a href="/en/ai-novel-writer/chapter-continuity/">Chapter continuity tutorial</a></p>
+        </div>
+        <div class="stage" data-depth>
+          <div class="bignum" aria-hidden="true" data-font="smiley">01</div>
+          <figure class="win main" data-layer="1" data-media-language="zh" style="aspect-ratio:1442/901"><img src="/assets/shots/pagekin-ai-sample-1.3.2/02-cast-zh.jpg" alt="书童 1.3.2 中文界面中《雾港来信》确认采用的 8 位 AI 角色及林昭档案" data-i18n-alt="novelScreenAlt" width="1442" height="901" loading="lazy"><span class="badge" data-i18n="pagekinProofLabel">1.3.2 实际截图</span></figure>
+          <figure class="win main" data-media-language="en" style="aspect-ratio:auto;overflow:visible"><div style="padding:24px"><h3>Start your first book in English</h3><p>Follow four real screenshots of manual setup in Windows 1.3.2. Choose the interface and writing language for the fictional sample The Last Lantern.</p><a href="/en/ai-novel-writer/#demo">Follow the English setup guide</a><p>This guide demonstrates setup. It contains no AI writing, review or revision result.</p></div></figure>
+        </div>
+      </article>
+
+      <article class="field invoice" id="invoice">
+        <div class="stage" data-depth>
+          <div class="bignum" aria-hidden="true" data-font="smiley">02</div>
+          <figure class="win main" data-layer="1"><video muted loop playsinline preload="none" poster="/assets/shots/invoice-result.webp?v=20261002-img2" width="1280" height="900" aria-label="InvoiceFlowAI 软件界面" data-i18n-aria="invoiceScreenAlt" data-autoplay><source src="/assets/video/invoiceflowai.mp4" type="video/mp4"></video><span class="badge"><span data-i18n="realDemo">真实录屏</span>&nbsp;·&nbsp;<span data-i18n="sixtySeconds">60 秒</span></span></figure>
+          <figure class="win sub" data-layer="2"><img src="/assets/shots/invoice-process.webp?v=20261002-img2" alt="InvoiceFlowAI 处理中心界面" data-i18n-alt="invoiceProcessAlt" width="1280" height="900" loading="lazy"></figure>
+        </div>
+        <div class="copy">
+          <span class="tag"><b data-font="smiley">02</b><span data-i18n="tagFlagship">主力作品</span></span>
+          <div class="poster" data-font="smiley" data-i18n-html="posterInvoice" aria-hidden="true">发票<br>一键整理</div>
+          <h2 data-i18n="invoiceTitle">把邮箱里的发票，一次整理清楚。</h2>
+          <p data-i18n="invoiceBody">InvoiceFlowAI 批量收集电子发票，识别关键信息、去重并分类，最后生成 Excel 汇总。适合发票很多、来源分散，又不想逐张下载和手工录入的人。</p>
+          <ul class="chips"><li data-i18n="invoiceFeature1">邮箱附件批量收集</li><li data-i18n="invoiceFeature2">发票识别、去重与分类</li><li data-i18n="invoiceFeature3">Excel 报销汇总</li></ul>
+          <div class="actions">
+            <a class="btn fill" href="/invoice-downloader/"><span data-i18n="learnProject">了解这个作品</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
+            <a class="btn line" href="/invoice-downloader/demo/"><span class="icon i-play" aria-hidden="true"></span><span data-i18n="demoLabel">观看演示</span></a>
+            <a class="btn line" href="https://github.com/EthanYoQ/Invoice-Downloader" target="_blank" rel="noreferrer"><span data-i18n="viewSource">查看源码</span><span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </article>
+
+    <section class="pale" id="whisper">
+      <div class="copy">
+        <span class="tag"><b data-font="smiley">03</b><span data-i18n="whisperName">AI 语音输入法</span></span>
+        <div class="poster" data-font="smiley" data-i18n-html="posterWhisper" aria-hidden="true">说话<br>成字</div>
+        <h2 data-i18n="whisperTitle">按住说话，松开就得到可以继续使用的文字。</h2>
+        <p data-i18n="whisperBody">Whisper Input 是一个 Windows 桌面语音输入工具。按下快捷键开始口述，松开后完成转写与整理，并把结果插入当前光标位置。适合写作、聊天和任何不想长时间敲键盘的场景。</p>
+        <ul class="chips"><li data-i18n="whisperFeature1">全局快捷键口述</li><li data-i18n="whisperFeature2">中文转写与文本整理</li><li data-i18n="whisperFeature3">结果插入当前光标</li></ul>
+        <div class="actions">
+          <a class="btn fill" href="/whisper-input/"><span data-i18n="learnProject">了解这个作品</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
+          <a class="btn line" href="https://github.com/EthanYoQ/whisper-input" target="_blank" rel="noreferrer"><span data-i18n="viewSource">查看源码</span><span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+        </div>
+      </div>
+      <figure><img src="/assets/shots/whisper-overview.webp?v=20261002-img2" alt="Whisper Input 当前软件界面" data-i18n-alt="whisperScreenAlt" width="1240" height="800" loading="lazy"><span class="badge pending"><span data-i18n="currentInterface">当前版本界面</span>&nbsp;·&nbsp;<span data-i18n="recordingPending">新版录屏补录中</span></span></figure>
+    </section>
+
+    <div class="rest">
+    <section class="also shell reveal" id="xiaohongshu">
+      <div class="also-row">
+        <div>
+          <div class="also-name"><img src="/assets/icons/xiaohongshu-workbench.png" alt="" width="26" height="26"><span data-i18n="xhsName">AI 小红书工作台</span></div>
+          <h2 data-i18n="xhsTitle">从选题到预览，在一个工作台完成。</h2>
+        </div>
+        <div>
+          <p data-i18n="xhsBody">AI 小红书工作台围绕账号定位和真实热点开展内容工作：先研究，再生成图文；在完整预览里检查标题、正文和图片，最后由人确认。目标不是批量制造内容，而是减少反复切换工具的时间。</p>
+          <ul class="mini"><li data-i18n="xhsFeature1">热点与选题研究</li><li data-i18n="xhsFeature2">原创图文工作流</li><li data-i18n="xhsFeature3">发布前人工确认</li></ul>
+        </div>
+        <div class="links">
+          <a href="/xiaohongshu-workbench/"><span data-i18n="learnProject">了解这个作品</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
+          <a href="https://github.com/EthanYoQ/agent-xiaohongshu-workbench" target="_blank" rel="noreferrer"><span data-i18n="viewSource">查看源码</span><span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="principles shell reveal" aria-labelledby="principles-title">
+      <div><p class="kicker">HOW I BUILD</p><h2 id="principles-title" data-font="smiley" data-i18n="principlesTitle">作品不是概念图，而是可以真实使用的软件。</h2></div>
+      <div class="principles-grid">
+        <div><span>01</span><strong data-i18n="principle1Title">开源透明与免费</strong><p data-i18n="principle1Body">无论是源代码还是工具，都免费向所有人开放。</p></div>
+        <div><span>02</span><strong data-i18n="principle2Title">云端与本地自选</strong><p data-i18n="principle2Body">既可接云端高性能 API，也可直连本地离线模型。</p></div>
+        <div><span>03</span><strong data-i18n="principle3Title">由你做决定</strong><p data-i18n="principle3Body">AI 给建议，关键步骤由人确认。</p></div>
+        <div><span>04</span><strong data-i18n="principle4Title">持续打磨</strong><p data-i18n="principle4Body">从真实问题出发，把反馈做进下一版。</p></div>
+      </div>
+    </section>
+
+    <section class="about shell reveal" id="about" aria-labelledby="about-title">
+      <div class="about-card">
+        <img class="about-avatar" src="/assets/brand/ethan.png" alt="Ethan 的头像" data-i18n-alt="avatarAltShort" width="110" height="110" loading="lazy">
+        <div>
+          <h2 id="about-title" data-font="kai">Ethan <span class="handle">/ EthanYoQ</span></h2>
+          <p data-i18n="footerLine">把重复工作，变成更可靠的系统。</p>
+          <div class="about-links"><a class="button button-ghost" href="https://github.com/EthanYoQ?tab=repositories" target="_blank" rel="noreferrer"><span class="icon i-github" aria-hidden="true"></span><span data-i18n="viewAll">查看全部作品</span></a></div>
+        </div>
+        <div class="contact-card contact-card-qr" data-contact="zh">
+          <img src="/assets/contact/wechat-qr.jpg" alt="Ethan 的微信公众号二维码" data-i18n-alt="qrAlt" width="104" height="104" loading="lazy">
+          <div><strong data-i18n="wechatTitle">新作品发布公众号</strong><span data-i18n="wechatNote">和作者交流 &amp; 提建议</span></div>
+        </div>
+        <a class="contact-card contact-card-github" data-contact="en" href="https://github.com/EthanYoQ" target="_blank" rel="noreferrer" hidden>
+          <span class="gh-mark"><span class="icon i-github" aria-hidden="true"></span></span>
+          <span><strong data-i18n="githubCardTitle">Find me on GitHub</strong><span data-i18n="githubCardNote">Source code, releases and new projects</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="faq-section shell reveal" id="faq" aria-labelledby="faq-title">
+      <div class="faq-intro">
+        <p class="kicker" data-i18n="faqKicker">FREQUENTLY ASKED QUESTIONS</p>
+        <h2 id="faq-title" data-font="smiley" data-i18n="faqTitle">关于作品、定位与使用方式的常见问题。</h2>
+        <p class="lead" data-i18n="faqLead">这里整理了关于作品独立性、数据隐私、模型接入与开源许可的核心答疑，方便快速了解并供 AI 引擎准确索引。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3 data-i18n="faqQ1">Ethan / EthanYoQ 是谁？这个 AI LAB 的定位是什么？</h3>
+          <div class="faq-answer">
+            <p data-i18n="faqA1_1">Ethan 是一位独立 AI 工具开发者。AI LAB 是一个面向真实生产力痛点的个人实验田，致力于把日常高频、繁琐的重复劳动转化为稳定、可检验的桌面工具。</p>
+            <p data-i18n="faqA1_2">核心作品包括 AI 长篇小说写作工作台、小红书图文内容工作台、发票一键整理与 Windows 语音输入法。所有作品坚持开源透明，无论是源代码还是工具，都免费向所有人开放。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3 data-i18n="faqQ2">这里的 AI 工具与市面上的商业云端工具有什么核心区别？</h3>
+          <div class="faq-answer">
+            <p data-i18n="faqA2_1">1. 开源透明与完全免费：我坚持的不是本地优先，而是开源透明、免费做出来的工具，无论是源代码还是工具，都免费向所有人开放。</p>
+            <p data-i18n="faqA2_2">2. 零会员与自带模型（BYOK）：不设商业订阅套路与按月扣费。用户既可以使用云端模型 API（如 DeepSeek、OpenAI、Gemini），也可以接入本地离线模型（如 Ollama），不收取任何软件平台会员费。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3 data-i18n="faqQ3">项目可以直接下载体验吗？支持哪些操作系统？</h3>
+          <div class="faq-answer">
+            <p data-i18n="faqA3">所有项目均开源并提供 GitHub Release 安装包。书童 Pagekin 支持 Windows 与 macOS，Whisper Input 目前专注 Windows，发票整理与小红书工作台支持跨平台运行。作品详情页提供源码、操作截图或演示，以及下载入口。Pagekin 的当前 1.3.2 图文与 1.3.0 历史视频分别标注。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3 data-i18n="faqQ4"></h3>
+          <div class="faq-answer">
+            <p data-i18n="faqA4"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing shell reveal">
+      <h2 data-font="smiley" data-i18n="footerLine">把重复工作，变成更可靠的系统。</h2>
+      <p class="lead" data-i18n="closingBody">每个项目都从一个具体问题开始。你可以下载体验、查看源码，也可以把真实反馈留给我。</p>
+      <div class="actions"><a class="btn fill" href="https://github.com/EthanYoQ?tab=repositories" target="_blank" rel="noreferrer"><span class="icon i-star" aria-hidden="true"></span><span data-i18n="starCta">去 GitHub 逛逛，顺手点个 Star</span></a></div>
+    </section>
+    </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-grid"><div><strong>EthanYoQ / AI LAB</strong><p data-i18n="footerLine">把重复工作，变成更可靠的系统。</p></div><div class="footer-links"><a href="#work" data-i18n="navWork">全部作品</a><a href="https://github.com/EthanYoQ" target="_blank" rel="noreferrer">GitHub</a><a href="#about" data-i18n="navAbout">关于我</a><a href="#faq" data-i18n="navFaq">常见问答</a></div><p class="copyright">© <span id="year">2026</span> EthanYoQ · orz.md</p></div></footer>
+  <script src="/i18n.js?v=20261211-seo" defer></script>
+  <script src="/home.js?v=20261211-seo" defer></script>
+</body>
+</html>

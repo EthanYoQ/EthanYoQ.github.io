@@ -3,71 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EthanYoQ | AI 作品与实验</title>
-  <meta name="description" content="Ethan 的个人 AI 作品站：书童 Pagekin 小说写作、小红书内容工作台、发票一键整理与 AI 语音输入法。查看真实界面、演示视频、源码与下载入口。">
+  <title>EthanYoQ 的开源 AI 桌面工具｜书童 Pagekin、InvoiceFlowAI、轻语输入</title>
+  <meta name="description" content="独立开发者 Ethan（EthanYoQ）的作品站：书童 Pagekin 写长篇小说，InvoiceFlowAI 把邮箱电子发票整理成 Excel，轻语输入把中文口述变成文字，另有小红书图文工作台。全部开源免费，附真实截图、演示与下载。">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Ethan (EthanYoQ)">
   <meta name="theme-color" content="#1b5be0">
   <link rel="canonical" href="https://www.orz.md/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="EthanYoQ / AI LAB">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.orz.md/">
+  <link rel="alternate" hreflang="en" href="https://www.orz.md/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.orz.md/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="EthanYoQ">
+  <meta property="og:locale" content="zh_CN">
   <meta property="og:url" content="https://www.orz.md/">
-  <meta property="og:title" content="EthanYoQ | 独立开发者 AI 作品实验室 (AI Lab)">
-  <meta property="og:description" content="Ethan 的个人 AI 作品站：书童 Pagekin 小说写作、小红书内容工作台、发票一键整理与 AI 语音输入法。专注开源透明、完全免费与实用生产力。">
+  <meta property="og:title" content="EthanYoQ 的开源 AI 桌面工具｜书童 Pagekin、InvoiceFlowAI、轻语输入">
+  <meta property="og:description" content="独立开发者 Ethan（EthanYoQ）的作品站：书童 Pagekin 写长篇小说，InvoiceFlowAI 把邮箱电子发票整理成 Excel，轻语输入把中文口述变成文字，另有小红书图文工作台。全部开源免费，附真实截图、演示与下载。">
   <meta property="og:image" content="https://www.orz.md/assets/brand/ethan.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="EthanYoQ | 独立开发者 AI 作品实验室 (AI Lab)">
-  <meta name="twitter:description" content="Ethan 的个人 AI 作品站：书童 Pagekin 小说写作、小红书内容工作台、发票一键整理与 AI 语音输入法。专注开源透明、完全免费与实用生产力。">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="EthanYoQ 的开源 AI 桌面工具｜书童 Pagekin、InvoiceFlowAI、轻语输入">
+  <meta name="twitter:description" content="独立开发者 Ethan（EthanYoQ）的作品站：书童 Pagekin 写长篇小说，InvoiceFlowAI 把邮箱电子发票整理成 Excel，轻语输入把中文口述变成文字，另有小红书图文工作台。全部开源免费，附真实截图、演示与下载。">
   <meta name="twitter:image" content="https://www.orz.md/assets/brand/ethan.png">
   <link rel="icon" href="/assets/brand/ethan.png" type="image/png">
-  <link rel="preload" href="/assets/fonts/kai-display.woff2?v=20261002-img2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/smiley-display.woff2?v=20261025-pagekin" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/kai-display.woff2?v=20261211-seo" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/smiley-display.woff2?v=20261211-seo" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/brand/ethan.png" as="image">
-  <link rel="stylesheet" href="/home.css?v=20261025-pagekin">
+  <link rel="stylesheet" href="/home.css?v=20261211-seo">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"ProfilePage","name":"EthanYoQ AI 作品与实验","url":"https://www.orz.md/","mainEntity":{"@type":"Person","name":"Ethan","url":"https://github.com/EthanYoQ","sameAs":["https://github.com/EthanYoQ"]}}
-  </script>
-  <script type="application/ld+json">
-  {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "name": "EthanYoQ AI LAB",
-      "url": "https://www.orz.md/",
-      "description": "Ethan 的个人 AI 作品站：书童 Pagekin 小说写作、小红书内容工作台、发票一键整理与 AI 语音输入法。"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Ethan / EthanYoQ 是谁？这个 AI LAB 的定位是什么？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ethan 是一位独立 AI 工具开发者。AI LAB 是一个面向真实生产力痛点的个人实验田，致力于把日常高频、繁琐的重复劳动转化为稳定、可检验的桌面工具。 核心作品包括 AI 长篇小说写作工作台、小红书图文内容工作台、发票一键整理与 Windows 语音输入法。所有作品坚持开源透明，无论是源代码还是工具，都免费向所有人开放。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "这里的 AI 工具与市面上的商业云端工具有什么核心区别？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "1. 开源透明与完全免费：我坚持的不是本地优先，而是开源透明、免费做出来的工具，无论是源代码还是工具，都免费向所有人开放。 2. 零会员与自带模型（BYOK）：不设商业订阅套路与按月扣费。用户既可以使用云端模型 API（如 DeepSeek、OpenAI、Gemini），也可以接入本地离线模型（如 Ollama），不收取任何软件平台会员费。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "项目可以直接下载体验吗？支持哪些操作系统？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "所有项目均开源并提供 GitHub Release 安装包。书童 Pagekin 支持 Windows 与 macOS，Whisper Input 目前专注 Windows，发票整理与小红书工作台支持跨平台运行。作品详情页提供源码、操作截图或演示，以及下载入口。Pagekin 的当前 1.3.2 图文与 1.3.0 历史视频分别标注。"
-          }
-        }
-      ]
-    }
-  ]
-}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.orz.md/#website","url":"https://www.orz.md/","name":"EthanYoQ","alternateName":["orz.md","Ethan AI Lab"],"inLanguage":["zh-CN","en"],"publisher":{"@id":"https://www.orz.md/#person"}},{"@type":"ProfilePage","@id":"https://www.orz.md/#page","url":"https://www.orz.md/","name":"EthanYoQ 的开源 AI 桌面工具｜书童 Pagekin、InvoiceFlowAI、轻语输入","description":"独立开发者 Ethan（EthanYoQ）的作品站：书童 Pagekin 写长篇小说，InvoiceFlowAI 把邮箱电子发票整理成 Excel，轻语输入把中文口述变成文字，另有小红书图文工作台。全部开源免费，附真实截图、演示与下载。","inLanguage":"zh-CN","isPartOf":{"@id":"https://www.orz.md/#website"},"mainEntity":{"@id":"https://www.orz.md/#person"}},{"@type":"Person","@id":"https://www.orz.md/#person","name":"Ethan","alternateName":"EthanYoQ","url":"https://www.orz.md/","image":"https://www.orz.md/assets/brand/ethan.png","jobTitle":"独立开发者","sameAs":["https://github.com/EthanYoQ"]},{"@type":"ItemList","name":"EthanYoQ projects","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"Pagekin","alternateName":["书童","书童 Pagekin","AI Novel Writer","AI 小说作家"],"url":"https://www.orz.md/ai-novel-writer/","description":"免费开源的 AI 长篇小说写作桌面软件：人物与世界观、章节蓝图、草稿、审稿与逐段修订放在同一个项目里。模型自行配置，支持云端接口和本机 Ollama。","applicationCategory":"DesktopApplication","operatingSystem":"Windows, macOS","license":"https://www.gnu.org/licenses/gpl-3.0.html","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/EthanYoQ/Pagekin/releases/latest","sameAs":"https://github.com/EthanYoQ/Pagekin","author":{"@id":"https://www.orz.md/#person"}}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"InvoiceFlowAI","alternateName":["Invoice-Downloader","发票一键整理"],"url":"https://www.orz.md/invoice-downloader/","description":"从 QQ 或 163 邮箱批量收集 PDF、OFD、XML 电子发票，用智谱 GLM 识别、去重、分类，并生成 Excel 报销汇总。","applicationCategory":"BusinessApplication","operatingSystem":"Windows, macOS","license":"https://www.apache.org/licenses/LICENSE-2.0","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/EthanYoQ/Invoice-Downloader/releases/latest","sameAs":"https://github.com/EthanYoQ/Invoice-Downloader","author":{"@id":"https://www.orz.md/#person"}}},{"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"Whisper Input","alternateName":["轻语输入","AI 语音输入法"],"url":"https://www.orz.md/whisper-input/","description":"Windows 中文 AI 语音输入：按全局快捷键说话，经你配置的云端语音识别和大模型整理成文字，插入当前光标。","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows","license":"https://www.apache.org/licenses/LICENSE-2.0","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/EthanYoQ/whisper-input/releases/latest","sameAs":"https://github.com/EthanYoQ/whisper-input","author":{"@id":"https://www.orz.md/#person"}}},{"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"小红书图文工作台","alternateName":["Xiaohongshu Workbench","agent-xiaohongshu-workbench","AI 小红书工作台"],"url":"https://www.orz.md/xiaohongshu-workbench/","description":"小红书图文内容的 Agent 工作流：账号定位、热点研究、原创文稿、配图、完整预览，最后由人确认发布。推理由本机 Codex Agent 完成。","applicationCategory":"BusinessApplication","operatingSystem":"Windows, macOS","license":"https://opensource.org/license/mit","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/EthanYoQ/agent-xiaohongshu-workbench/releases/latest","sameAs":"https://github.com/EthanYoQ/agent-xiaohongshu-workbench","author":{"@id":"https://www.orz.md/#person"}}}]},{"@type":"FAQPage","@id":"https://www.orz.md/#faq","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"Ethan（EthanYoQ）是谁？orz.md 上有哪些作品？","acceptedAnswer":{"@type":"Answer","text":"Ethan（GitHub：EthanYoQ）是独立开发者，把工作中反复出现的步骤做成开源的桌面 AI 工具。orz.md 是他的作品站，每个作品都附源码、真实截图或录屏，以及 GitHub Releases 下载入口。 目前有四款：书童 Pagekin，AI 长篇小说写作软件（Windows / macOS，GPL-3.0）；InvoiceFlowAI，邮箱电子发票整理与 Excel 汇总（Windows / Apple Silicon Mac，Apache-2.0）；轻语输入 Whisper Input，中文 AI 语音输入（Windows，Apache-2.0）；小红书图文工作台，Agent 内容工作流（Windows / Apple Silicon Mac，MIT）。"}},{"@type":"Question","name":"这些工具收费吗？和订阅制 AI 软件有什么不同？","acceptedAnswer":{"@type":"Answer","text":"软件本身免费、源码公开，没有会员和按月订阅。AI 功能调用你自己配置的模型服务，费用按用量直接付给服务商。 各工具使用的模型不同：书童 Pagekin 可接 DeepSeek、OpenAI、Gemini 等云端接口，也可接本机 Ollama；InvoiceFlowAI 用智谱 GLM 识别发票，需要自己的 API Key；轻语输入使用你配置的云端语音识别和大模型，不是离线输入法；小红书工作台由本机的 Codex Agent 完成推理，不接第三方模型 API。"}},{"@type":"Question","name":"可以直接下载吗？支持哪些系统？","acceptedAnswer":{"@type":"Answer","text":"可以，四款都在 GitHub Releases 提供安装包。书童 Pagekin 支持 Windows x64、Apple Silicon Mac 和 Intel Mac；InvoiceFlowAI 与小红书工作台支持 Windows 和 Apple Silicon Mac；轻语输入目前只支持 Windows。小红书工作台的安装包不含 Codex CLI 和 Chrome，需要先自行准备。"}},{"@type":"Question","name":"我的稿件、邮件和录音会发到哪里？","acceptedAnswer":{"@type":"Answer","text":"项目文件保存在你自己的电脑上，只有调用云端模型时，相关内容才会发给你配置的服务商。书童 Pagekin 会发送生成所需的提示词和故事上下文，模型指向本机 Ollama 时则在本机处理；InvoiceFlowAI 在本地处理邮件和发票文件，启用 GLM 识别时会把发票图片发给智谱；轻语输入会把录音发给云端语音识别服务，再把识别文字发给大模型整理。"}}]}]}
   </script>
 <style>html:lang(en) [data-media-language="zh"],html:lang(zh) [data-media-language="en"]{display:none!important}html:lang(en) .pagekin-english-link{display:none}</style>
 </head>
@@ -76,14 +39,12 @@
 
   <header class="site-header">
     <nav class="nav" aria-label="主导航" data-i18n-aria="navLabel">
-      <a class="brand" href="#top" aria-label="EthanYoQ 首页"><span class="brand-name">EthanYoQ</span></a>
+      <a class="brand" href="#top" aria-label="EthanYoQ 首页" data-i18n-aria="brandLabel"><span class="brand-name">EthanYoQ</span></a>
       <div class="nav-links">
         <a href="#work" data-i18n="navWork">全部作品</a>
         <a href="#about" data-i18n="navAbout">关于我</a>
         <a href="#faq" data-i18n="navFaq">常见问答</a>
-        <div class="language-switch" aria-label="语言" data-i18n-aria="languageLabel">
-          <button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
-        </div>
+        <div class="language-switch" aria-label="语言"><a href="/" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a><a href="/en/" hreflang="en" lang="en">EN</a></div>
         <a href="https://github.com/EthanYoQ" target="_blank" rel="noreferrer">GitHub</a>
       </div>
     </nav>
@@ -102,7 +63,7 @@
         </div>
         <ul class="hero-facts">
           <li data-i18n="heroFact1">开源透明，免费使用</li>
-          <li data-i18n="heroFact2">云端与本地模型自选</li>
+          <li data-i18n="heroFact2">自带模型服务，不收会员费</li>
           <li data-i18n="heroFact3">真实界面与操作记录</li>
         </ul>
       </div>
@@ -127,20 +88,19 @@
           <span class="tag"><b data-font="smiley">01</b><span data-i18n="tagFlagship">主力作品</span></span>
           <div class="poster" data-font="smiley" data-i18n-html="posterNovel" aria-hidden="true">AI 写<br>长篇</div>
           <h2 data-i18n="novelTitle">书童 Pagekin，把设定、章节和修稿放在同一个项目。</h2>
-          <p data-i18n="novelBody">书童 Pagekin（原 AI Novel Writer）是免费开源的 AI 小说写作桌面软件。整理人物和设定，生成一章草稿，再选择审稿建议并逐段确认修改。模型需要自行配置，云端费用另计。下方为 1.3.2 中文实际截图，展示虚构样例《雾港来信》的 8 位角色。角色由 AI 生成，作者在角色提议中确认采用。</p>
+          <p data-i18n="novelBody">书童 Pagekin（原 AI Novel Writer）是免费开源的 AI 长篇小说写作桌面软件，支持 Windows 和 macOS。整理人物和设定，生成章节蓝图和草稿，再选择审稿建议、逐段确认修改；也能导入写好的旧稿接着写。模型自行配置，可用云端服务或本机 Ollama。下方为 1.3.2 中文实际截图：虚构样例《雾港来信》中由 AI 生成、作者确认采用的 8 位角色。</p>
           <ul class="chips"><li data-i18n="novelFeature1">自主生成大纲与场景蓝图</li><li data-i18n="novelFeature2">人物与世界观资料</li><li data-i18n="novelFeature3">云端/本地双支持与审稿闭环</li></ul>
           <div class="actions">
             <a class="btn fill" href="/ai-novel-writer/" data-pagekin-product><span data-i18n="learnProject">了解这个作品</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
             <a class="btn line pagekin-english-link" href="/en/ai-novel-writer/" hreflang="en"><span>Pagekin 英文官网</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
-            <a class="btn line" href="/ai-novel-writer/#demo" data-pagekin-guide><span class="icon i-arrow-right" aria-hidden="true"></span><span data-i18n="pagekinGuideLabel">查看 1.3.2 图文</span></a>
-            <a class="btn line" href="https://github.com/EthanYoQ/AI-Novel-Writer" target="_blank" rel="noreferrer"><span data-i18n="viewSource">查看源码</span><span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
+            <a class="btn line" href="/ai-novel-writer/#demo" data-pagekin-guide><span class="icon i-arrow-right" aria-hidden="true"></span><span data-i18n="pagekinGuideLabel">查看入门图文</span></a>
+            <a class="btn line" href="https://github.com/EthanYoQ/Pagekin" target="_blank" rel="noreferrer"><span data-i18n="viewSource">查看源码</span><span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
           </div>
-          <p><a href="/ai-novel-writer/demo/">书童 Pagekin 审稿与改稿实录</a> · <a href="/en/ai-novel-writer/chapter-continuity/" lang="en" hreflang="en">Pagekin chapter continuity tutorial</a></p>
+          <p data-media-language="zh"><a href="/ai-novel-writer/demo/">书童 Pagekin 审稿与改稿实录</a> · <a href="/en/ai-novel-writer/chapter-continuity/" lang="en" hreflang="en">Pagekin chapter continuity tutorial</a></p>
         </div>
         <div class="stage" data-depth>
           <div class="bignum" aria-hidden="true" data-font="smiley">01</div>
           <figure class="win main" data-layer="1" data-media-language="zh" style="aspect-ratio:1442/901"><img src="/assets/shots/pagekin-ai-sample-1.3.2/02-cast-zh.jpg" alt="书童 1.3.2 中文界面中《雾港来信》确认采用的 8 位 AI 角色及林昭档案" data-i18n-alt="novelScreenAlt" width="1442" height="901" loading="lazy"><span class="badge" data-i18n="pagekinProofLabel">1.3.2 实际截图</span></figure>
-          <figure class="win main" data-media-language="en" style="aspect-ratio:auto;overflow:visible"><div style="padding:24px"><h3>Start your first book in English</h3><p>Follow four real screenshots of manual setup in Windows 1.3.2. Choose the interface and writing language for the fictional sample The Last Lantern.</p><a href="/en/ai-novel-writer/#demo">Follow the English setup guide</a><p>This guide demonstrates setup. It contains no AI writing, review or revision result.</p></div></figure>
         </div>
       </article>
 
@@ -154,7 +114,7 @@
           <span class="tag"><b data-font="smiley">02</b><span data-i18n="tagFlagship">主力作品</span></span>
           <div class="poster" data-font="smiley" data-i18n-html="posterInvoice" aria-hidden="true">发票<br>一键整理</div>
           <h2 data-i18n="invoiceTitle">把邮箱里的发票，一次整理清楚。</h2>
-          <p data-i18n="invoiceBody">InvoiceFlowAI 批量收集电子发票，识别关键信息、去重并分类，最后生成 Excel 汇总。适合发票很多、来源分散，又不想逐张下载和手工录入的人。</p>
+          <p data-i18n="invoiceBody">InvoiceFlowAI 连接你的 QQ 或 163 邮箱，批量收集 PDF、OFD、XML 电子发票和部分发票下载链接，识别关键信息、去重分类，最后生成 Excel 报销汇总。识别使用智谱 GLM，需要自己的 API Key，低置信度的结果留给人工检查。</p>
           <ul class="chips"><li data-i18n="invoiceFeature1">邮箱附件批量收集</li><li data-i18n="invoiceFeature2">发票识别、去重与分类</li><li data-i18n="invoiceFeature3">Excel 报销汇总</li></ul>
           <div class="actions">
             <a class="btn fill" href="/invoice-downloader/"><span data-i18n="learnProject">了解这个作品</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
@@ -166,17 +126,17 @@
 
     <section class="pale" id="whisper">
       <div class="copy">
-        <span class="tag"><b data-font="smiley">03</b><span data-i18n="whisperName">AI 语音输入法</span></span>
+        <span class="tag"><b data-font="smiley">03</b><span data-i18n="whisperName">轻语输入 · AI 语音输入</span></span>
         <div class="poster" data-font="smiley" data-i18n-html="posterWhisper" aria-hidden="true">说话<br>成字</div>
         <h2 data-i18n="whisperTitle">按住说话，松开就得到可以继续使用的文字。</h2>
-        <p data-i18n="whisperBody">Whisper Input 是一个 Windows 桌面语音输入工具。按下快捷键开始口述，松开后完成转写与整理，并把结果插入当前光标位置。适合写作、聊天和任何不想长时间敲键盘的场景。</p>
+        <p data-i18n="whisperBody">轻语输入（Whisper Input）是 Windows 上的中文 AI 语音输入工具。按下全局快捷键说话，它通过你配置的云端语音识别和大模型，把口语整理成去掉口头语、可以分段的文字，插入当前光标；插入失败时自动复制到剪贴板。</p>
         <ul class="chips"><li data-i18n="whisperFeature1">全局快捷键口述</li><li data-i18n="whisperFeature2">中文转写与文本整理</li><li data-i18n="whisperFeature3">结果插入当前光标</li></ul>
         <div class="actions">
           <a class="btn fill" href="/whisper-input/"><span data-i18n="learnProject">了解这个作品</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
           <a class="btn line" href="https://github.com/EthanYoQ/whisper-input" target="_blank" rel="noreferrer"><span data-i18n="viewSource">查看源码</span><span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
         </div>
       </div>
-      <figure><img src="/assets/shots/whisper-overview.webp?v=20261002-img2" alt="Whisper Input 当前软件界面" data-i18n-alt="whisperScreenAlt" width="1240" height="800" loading="lazy"><span class="badge pending"><span data-i18n="currentInterface">当前版本界面</span>&nbsp;·&nbsp;<span data-i18n="recordingPending">新版录屏补录中</span></span></figure>
+      <figure><img src="/assets/shots/whisper-overview.webp?v=20261002-img2" alt="轻语输入 Whisper Input 当前软件界面" data-i18n-alt="whisperScreenAlt" width="1240" height="800" loading="lazy"><span class="badge pending"><span data-i18n="currentInterface">当前版本界面</span>&nbsp;·&nbsp;<span data-i18n="recordingPending">新版录屏补录中</span></span></figure>
     </section>
 
     <div class="rest">
@@ -187,7 +147,7 @@
           <h2 data-i18n="xhsTitle">从选题到预览，在一个工作台完成。</h2>
         </div>
         <div>
-          <p data-i18n="xhsBody">AI 小红书工作台围绕账号定位和真实热点开展内容工作：先研究，再生成图文；在完整预览里检查标题、正文和图片，最后由人确认。目标不是批量制造内容，而是减少反复切换工具的时间。</p>
+          <p data-i18n="xhsBody">小红书图文工作台围绕账号定位和真实热点开展内容工作：先研究，再生成原创图文；在完整预览里检查标题、正文和图片，最后由人确认是否发布。推理由本机的 Codex Agent 完成，目标不是批量制造内容，而是减少反复切换工具的时间。</p>
           <ul class="mini"><li data-i18n="xhsFeature1">热点与选题研究</li><li data-i18n="xhsFeature2">原创图文工作流</li><li data-i18n="xhsFeature3">发布前人工确认</li></ul>
         </div>
         <div class="links">
@@ -201,7 +161,7 @@
       <div><p class="kicker">HOW I BUILD</p><h2 id="principles-title" data-font="smiley" data-i18n="principlesTitle">作品不是概念图，而是可以真实使用的软件。</h2></div>
       <div class="principles-grid">
         <div><span>01</span><strong data-i18n="principle1Title">开源透明与免费</strong><p data-i18n="principle1Body">无论是源代码还是工具，都免费向所有人开放。</p></div>
-        <div><span>02</span><strong data-i18n="principle2Title">云端与本地自选</strong><p data-i18n="principle2Body">既可接云端高性能 API，也可直连本地离线模型。</p></div>
+        <div><span>02</span><strong data-i18n="principle2Title">自带模型，不收会员费</strong><p data-i18n="principle2Body">软件免费，AI 费用直接付给你选的模型服务商。书童 Pagekin 还可以接本机 Ollama。</p></div>
         <div><span>03</span><strong data-i18n="principle3Title">由你做决定</strong><p data-i18n="principle3Body">AI 给建议，关键步骤由人确认。</p></div>
         <div><span>04</span><strong data-i18n="principle4Title">持续打磨</strong><p data-i18n="principle4Body">从真实问题出发，把反馈做进下一版。</p></div>
       </div>
@@ -221,7 +181,7 @@
         </div>
         <a class="contact-card contact-card-github" data-contact="en" href="https://github.com/EthanYoQ" target="_blank" rel="noreferrer" hidden>
           <span class="gh-mark"><span class="icon i-github" aria-hidden="true"></span></span>
-          <span><strong data-i18n="githubCardTitle">Find me on GitHub</strong><span data-i18n="githubCardNote">Source code, releases and new projects</span></span>
+          <span><strong data-i18n="githubCardTitle">在 GitHub 找到我</strong><span data-i18n="githubCardNote">源码、安装包与新作品</span></span>
         </a>
       </div>
     </section>
@@ -230,27 +190,33 @@
       <div class="faq-intro">
         <p class="kicker" data-i18n="faqKicker">FREQUENTLY ASKED QUESTIONS</p>
         <h2 id="faq-title" data-font="smiley" data-i18n="faqTitle">关于作品、定位与使用方式的常见问题。</h2>
-        <p class="lead" data-i18n="faqLead">这里整理了关于作品独立性、数据隐私、模型接入与开源许可的核心答疑，方便快速了解并供 AI 引擎准确索引。</p>
+        <p class="lead" data-i18n="faqLead">关于作品、费用、数据去向和支持系统的直接回答。</p>
       </div>
       <div class="faq-list">
         <div class="faq-item">
-          <h3 data-i18n="faqQ1">Ethan / EthanYoQ 是谁？这个 AI LAB 的定位是什么？</h3>
+          <h3 data-i18n="faqQ1">Ethan（EthanYoQ）是谁？orz.md 上有哪些作品？</h3>
           <div class="faq-answer">
-            <p data-i18n="faqA1_1">Ethan 是一位独立 AI 工具开发者。AI LAB 是一个面向真实生产力痛点的个人实验田，致力于把日常高频、繁琐的重复劳动转化为稳定、可检验的桌面工具。</p>
-            <p data-i18n="faqA1_2">核心作品包括 AI 长篇小说写作工作台、小红书图文内容工作台、发票一键整理与 Windows 语音输入法。所有作品坚持开源透明，无论是源代码还是工具，都免费向所有人开放。</p>
+            <p data-i18n="faqA1_1">Ethan（GitHub：EthanYoQ）是独立开发者，把工作中反复出现的步骤做成开源的桌面 AI 工具。orz.md 是他的作品站，每个作品都附源码、真实截图或录屏，以及 GitHub Releases 下载入口。</p>
+            <p data-i18n="faqA1_2">目前有四款：书童 Pagekin，AI 长篇小说写作软件（Windows / macOS，GPL-3.0）；InvoiceFlowAI，邮箱电子发票整理与 Excel 汇总（Windows / Apple Silicon Mac，Apache-2.0）；轻语输入 Whisper Input，中文 AI 语音输入（Windows，Apache-2.0）；小红书图文工作台，Agent 内容工作流（Windows / Apple Silicon Mac，MIT）。</p>
           </div>
         </div>
         <div class="faq-item">
-          <h3 data-i18n="faqQ2">这里的 AI 工具与市面上的商业云端工具有什么核心区别？</h3>
+          <h3 data-i18n="faqQ2">这些工具收费吗？和订阅制 AI 软件有什么不同？</h3>
           <div class="faq-answer">
-            <p data-i18n="faqA2_1">1. 开源透明与完全免费：我坚持的不是本地优先，而是开源透明、免费做出来的工具，无论是源代码还是工具，都免费向所有人开放。</p>
-            <p data-i18n="faqA2_2">2. 零会员与自带模型（BYOK）：不设商业订阅套路与按月扣费。用户既可以使用云端模型 API（如 DeepSeek、OpenAI、Gemini），也可以接入本地离线模型（如 Ollama），不收取任何软件平台会员费。</p>
+            <p data-i18n="faqA2_1">软件本身免费、源码公开，没有会员和按月订阅。AI 功能调用你自己配置的模型服务，费用按用量直接付给服务商。</p>
+            <p data-i18n="faqA2_2">各工具使用的模型不同：书童 Pagekin 可接 DeepSeek、OpenAI、Gemini 等云端接口，也可接本机 Ollama；InvoiceFlowAI 用智谱 GLM 识别发票，需要自己的 API Key；轻语输入使用你配置的云端语音识别和大模型，不是离线输入法；小红书工作台由本机的 Codex Agent 完成推理，不接第三方模型 API。</p>
           </div>
         </div>
         <div class="faq-item">
-          <h3 data-i18n="faqQ3">项目可以直接下载体验吗？支持哪些操作系统？</h3>
+          <h3 data-i18n="faqQ3">可以直接下载吗？支持哪些系统？</h3>
           <div class="faq-answer">
-            <p data-i18n="faqA3">所有项目均开源并提供 GitHub Release 安装包。书童 Pagekin 支持 Windows 与 macOS，Whisper Input 目前专注 Windows，发票整理与小红书工作台支持跨平台运行。作品详情页提供源码、操作截图或演示，以及下载入口。Pagekin 的当前 1.3.2 图文与 1.3.0 历史视频分别标注。</p>
+            <p data-i18n="faqA3">可以，四款都在 GitHub Releases 提供安装包。书童 Pagekin 支持 Windows x64、Apple Silicon Mac 和 Intel Mac；InvoiceFlowAI 与小红书工作台支持 Windows 和 Apple Silicon Mac；轻语输入目前只支持 Windows。小红书工作台的安装包不含 Codex CLI 和 Chrome，需要先自行准备。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3 data-i18n="faqQ4">我的稿件、邮件和录音会发到哪里？</h3>
+          <div class="faq-answer">
+            <p data-i18n="faqA4">项目文件保存在你自己的电脑上，只有调用云端模型时，相关内容才会发给你配置的服务商。书童 Pagekin 会发送生成所需的提示词和故事上下文，模型指向本机 Ollama 时则在本机处理；InvoiceFlowAI 在本地处理邮件和发票文件，启用 GLM 识别时会把发票图片发给智谱；轻语输入会把录音发给云端语音识别服务，再把识别文字发给大模型整理。</p>
           </div>
         </div>
       </div>
@@ -266,7 +232,7 @@
   </main>
 
   <footer class="site-footer"><div class="shell footer-grid"><div><strong>EthanYoQ / AI LAB</strong><p data-i18n="footerLine">把重复工作，变成更可靠的系统。</p></div><div class="footer-links"><a href="#work" data-i18n="navWork">全部作品</a><a href="https://github.com/EthanYoQ" target="_blank" rel="noreferrer">GitHub</a><a href="#about" data-i18n="navAbout">关于我</a><a href="#faq" data-i18n="navFaq">常见问答</a></div><p class="copyright">© <span id="year">2026</span> EthanYoQ · orz.md</p></div></footer>
-  <script src="/i18n.js?v=20261026-ai132" defer></script>
-  <script src="/home.js?v=20261026-ai132" defer></script>
+  <script src="/i18n.js?v=20261211-seo" defer></script>
+  <script src="/home.js?v=20261211-seo" defer></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 /* EthanYoQ 作品站 · 雪山哈士奇 × 色域海报（见 DESIGN.md） */
-@font-face { font-family: "Smiley"; src: url(/assets/fonts/smiley-display.woff2?v=20261025-pagekin) format("woff2"); font-display: swap; }
-@font-face { font-family: "Kai"; src: url(/assets/fonts/kai-display.woff2?v=20261002-img2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Smiley"; src: url(/assets/fonts/smiley-display.woff2?v=20261211-seo) format("woff2"); font-display: swap; }
+@font-face { font-family: "Kai"; src: url(/assets/fonts/kai-display.woff2?v=20261211-seo) format("woff2"); font-display: swap; }
 
 :root {
   color-scheme: light;
@@ -63,6 +63,8 @@ a:focus-visible, button:focus-visible, video:focus-visible, summary:focus-visibl
 .language-switch > span { display: none; }
 .language-switch button { min-width: 36px; min-height: 36px; padding: 0 6px; color: var(--faint); background: none; border: 0; border-radius: 999px; cursor: pointer; font-size: .86rem; }
 .language-switch button[aria-pressed="true"] { color: var(--navy); font-weight: 760; }
+.language-switch a { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; min-height: 36px; padding: 0 6px; color: var(--faint); background: none; border-radius: 999px; font-size: .86rem; text-decoration: none; }
+.language-switch a[aria-current="page"] { color: var(--navy); font-weight: 760; }
 
 /* 按钮 */
 .hero-actions, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
