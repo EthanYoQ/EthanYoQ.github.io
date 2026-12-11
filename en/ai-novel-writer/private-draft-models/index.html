@@ -4,25 +4,41 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Check where an AI writing workflow sends your draft | Pagekin</title>
-  <meta name="description" content="Audit default, stage, embedding and reranking model settings before importing a private manuscript into Pagekin.">
+  <meta name="description" content="Before importing an unpublished novel into Pagekin, check whether the default, stage, embedding and reranking model settings each point to this device, your LAN or a remote service. No manuscript, keys or addresses needed.">
+  <meta name="robots" content="index, follow, max-snippet:-1">
   <link rel="canonical" href="https://www.orz.md/en/ai-novel-writer/private-draft-models/">
   <link rel="alternate" hreflang="en" href="https://www.orz.md/en/ai-novel-writer/private-draft-models/">
   <link rel="alternate" hreflang="zh-CN" href="https://www.orz.md/ai-novel-writer/private-draft-models/">
-  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css">
+  <link rel="alternate" hreflang="x-default" href="https://www.orz.md/en/ai-novel-writer/private-draft-models/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pagekin">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://www.orz.md/en/ai-novel-writer/private-draft-models/">
+  <meta property="og:title" content="Check where an AI writing workflow sends your draft | Pagekin">
+  <meta property="og:description" content="Before importing an unpublished novel into Pagekin, check whether the default, stage, embedding and reranking model settings each point to this device, your LAN or a remote service. No manuscript, keys or addresses needed.">
+  <meta property="og:image" content="https://www.orz.md/assets/icons/pagekin-icon-256.png">
+  <link rel="icon" href="/assets/icons/pagekin-icon-256.png" type="image/png">
+  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css?v=20261211">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Check where an AI writing workflow sends your draft", "description": "Before importing an unpublished novel into Pagekin, check whether the default, stage, embedding and reranking model settings each point to this device, your LAN or a remote service. No manuscript, keys or addresses needed.", "url": "https://www.orz.md/en/ai-novel-writer/private-draft-models/", "inLanguage": "en", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Ethan", "alternateName": "EthanYoQ", "url": "https://www.orz.md/"}, "about": {"@type": "SoftwareApplication", "name": "Pagekin", "alternateName": "书童", "url": "https://www.orz.md/en/ai-novel-writer/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pagekin", "item": "https://www.orz.md/en/ai-novel-writer/"}, {"@type": "ListItem", "position": 2, "name": "Author workbench", "item": "https://www.orz.md/en/ai-novel-writer/workbench/"}, {"@type": "ListItem", "position": 3, "name": "Check where an AI writing workflow sends your draft", "item": "https://www.orz.md/en/ai-novel-writer/private-draft-models/"}]}]}</script>
   <script defer src="/ai-novel-writer/outbound.js"></script>
-  <script defer src="/ai-novel-writer/author-entry.js"></script>
+  <script defer src="/ai-novel-writer/author-entry.js?v=20261211"></script>
 </head>
 <body>
-<nav><a href="/en/ai-novel-writer/">Pagekin</a><a href="/ai-novel-writer/private-draft-models/" lang="zh-CN">中文</a></nav>
+<nav aria-label="You are here"><span><a href="/en/ai-novel-writer/">Pagekin</a> › <a href="/en/ai-novel-writer/workbench/">Author workbench</a></span><a href="/ai-novel-writer/private-draft-models/" hreflang="zh-CN" lang="zh-CN">中文</a></nav>
 <main id="private-draft-models">
 <h1>Check where an AI writing workflow sends your draft</h1>
-<p>Select the endpoint location you confirmed for each profile. Check the routes actually used by your book first. The planner asks for no manuscript text, passwords or endpoint addresses.</p>
-<h2>Check the settings that can carry manuscript context</h2>
+<p>Pagekin keeps your books on your computer, but when it calls AI, your text and retrieved passages go to whichever model service you configured. One book can use four kinds of model setting, and each can point somewhere different. Check each one before importing a private manuscript.</p>
+<p><small>Free, runs in your browser · Records only the locations you pick. It needs no manuscript text, passwords or endpoint addresses and sends nothing.</small></p>
+<section><h2>When to use it</h2><p>You are about to import an unpublished, contracted or personal manuscript and want to know where text goes during writing, review and research lookups. Run it again after you switch model providers or set up a local Ollama model.</p></section>
+<section><h2>Record where each setting connects</h2>
 <div id="route-fields"></div><p id="route-result" role="status"></p>
 <p><a id="route-help" href="https://github.com/EthanYoQ/Pagekin">Check the configuration in the repository</a></p>
-<h2>Confirm with a public practice book</h2><ol><li>Open Settings → AI Models and check the default model. Inspect model overrides for your writing and review stages.</li><li>Inspect embedding and reranking separately. Import can send text passages to an embedding profile. Retrieval can send the query and selected passages to a reranker. Check which profile supplies fallback when a dedicated one is absent.</li><li>Use an invented paragraph to test the path you need. If you enable a connected WebDAV backup, that is a separate transfer.</li></ol>
-<p><a href="https://github.com/EthanYoQ/Pagekin/wiki/Recover-a-model-connection">Read the model protocol and connection guide</a></p>
-<p><a class="action" href="https://github.com/EthanYoQ/Pagekin/blob/master/README_en.md#where-is-my-data-stored">Read Pagekin’s source and data-handling notes</a></p>
+</section>
+<section><h2>What each setting sends</h2><ul><li><strong>Default generation</strong>: used for writing, rewriting and chat whenever nothing more specific is set. It receives your instruction, the relevant chapters and any retrieved passages.</li><li><strong>Generation overrides</strong>: you can give planning, drafting, review, refinement and other stages their own model. A stage with an override sends its context only to that model, so check each stage separately.</li><li><strong>Embedding</strong>: importing references or building a knowledge base sends passages to the embedding model. If none is set, the default model is used only if it is itself marked for embedding; otherwise nothing is embedded and no text leaves for this purpose.</li><li><strong>Reranking</strong>: optional. Retrieval sends the query and candidate passages to it for reordering. With no reranker set there is no reranking; the embedding endpoint is not reused automatically.</li><li>“This device” means the model runs on this computer, such as local Ollama. “Trusted LAN device” means another machine at home or work. Everything else counts as a remote service, including cloud APIs such as DeepSeek, OpenAI or Gemini and any relay.</li></ul></section>
+<section><h2>In the Pagekin desktop app</h2><p>Open Settings → AI models. Check the default model’s endpoint, then whether any stage in the stage assignments uses a different model, then the embedding and reranking models. Pagekin speaks the OpenAI-compatible, Gemini-native and Anthropic Messages protocols and can connect to local Ollama.</p><p><a class="action" href="/en/ai-novel-writer/">Download Pagekin for Windows or macOS (free and open source)</a></p></section>
+<section><h2>Confirm with a public practice book</h2><ol><li>Create a practice book holding only invented paragraphs and run the writing, review and research steps you plan to use.</li><li>Check your provider’s usage log or your local model’s log to confirm the requests arrive where you expect, and only there.</li><li>If you turn on WebDAV backup, that is a separate transfer: your book files are uploaded to the backup server you set, so confirm it separately.</li></ol></section>
+<section><h2>Related pages</h2><ul><li><a href="https://github.com/EthanYoQ/Pagekin/wiki/Recover-a-model-connection">Pagekin model protocol and connection guide</a></li><li><a href="https://github.com/EthanYoQ/Pagekin/blob/master/README_en.md#where-is-my-data-stored">Where Pagekin stores your data</a></li><li><a href="/en/ai-novel-writer/">Pagekin: open-source AI app for long-form fiction</a></li></ul></section>
+<p><small>Updated December 11, 2026 · by Ethan (EthanYoQ)</small></p>
 </main>
 </body>
 </html>

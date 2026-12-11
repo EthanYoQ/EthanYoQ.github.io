@@ -4,25 +4,43 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>把多个 TXT 或 Markdown 章节合并成带章号的小说稿 | Pagekin</title>
-  <meta name="description" content="在浏览器里按顺序合并 Obsidian 或本地文件夹中的 UTF-8 章节文件，下载带章号的 TXT，再在书童里核对导入预览。">
+  <meta name="description" content="每章一个文件时，在浏览器里按顺序合并 UTF-8 的 TXT 或 Markdown 章节，自动加上“第N章 标题”，下载一份书童能按章拆分的 TXT。文件不上传。">
+  <meta name="robots" content="index, follow, max-snippet:-1">
   <link rel="canonical" href="https://www.orz.md/ai-novel-writer/chapter-file-assembler/">
   <link rel="alternate" hreflang="en" href="https://www.orz.md/en/ai-novel-writer/chapter-file-assembler/">
   <link rel="alternate" hreflang="zh-CN" href="https://www.orz.md/ai-novel-writer/chapter-file-assembler/">
-  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css">
+  <link rel="alternate" hreflang="x-default" href="https://www.orz.md/en/ai-novel-writer/chapter-file-assembler/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pagekin">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://www.orz.md/ai-novel-writer/chapter-file-assembler/">
+  <meta property="og:title" content="把多个 TXT 或 Markdown 章节合并成带章号的小说稿 | Pagekin">
+  <meta property="og:description" content="每章一个文件时，在浏览器里按顺序合并 UTF-8 的 TXT 或 Markdown 章节，自动加上“第N章 标题”，下载一份书童能按章拆分的 TXT。文件不上传。">
+  <meta property="og:image" content="https://www.orz.md/assets/icons/pagekin-icon-256.png">
+  <link rel="icon" href="/assets/icons/pagekin-icon-256.png" type="image/png">
+  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css?v=20261211">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "把多个 TXT 或 Markdown 章节合并成带章号的小说稿", "description": "每章一个文件时，在浏览器里按顺序合并 UTF-8 的 TXT 或 Markdown 章节，自动加上“第N章 标题”，下载一份书童能按章拆分的 TXT。文件不上传。", "url": "https://www.orz.md/ai-novel-writer/chapter-file-assembler/", "inLanguage": "zh-CN", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Ethan", "alternateName": "EthanYoQ", "url": "https://www.orz.md/"}, "about": {"@type": "SoftwareApplication", "name": "Pagekin", "alternateName": "书童", "url": "https://www.orz.md/ai-novel-writer/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "书童", "item": "https://www.orz.md/ai-novel-writer/"}, {"@type": "ListItem", "position": 2, "name": "作者练习室", "item": "https://www.orz.md/ai-novel-writer/workbench/"}, {"@type": "ListItem", "position": 3, "name": "把多个 TXT 或 Markdown 章节合并成带章号的小说稿", "item": "https://www.orz.md/ai-novel-writer/chapter-file-assembler/"}]}]}</script>
   <script defer src="/ai-novel-writer/outbound.js"></script>
-  <script defer src="/ai-novel-writer/author-entry.js"></script>
+  <script defer src="/ai-novel-writer/author-entry.js?v=20261211"></script>
 </head>
 <body>
-<nav><a href="/ai-novel-writer/">Pagekin</a><a href="/en/ai-novel-writer/chapter-file-assembler/" lang="en">English</a></nav>
+<nav aria-label="当前位置"><span><a href="/ai-novel-writer/">书童</a> › <a href="/ai-novel-writer/workbench/">作者练习室</a></span><a href="/en/ai-novel-writer/chapter-file-assembler/" hreflang="en" lang="en">English</a></nav>
 <main id="chapter-file-assembler">
 <h1>把多个 TXT 或 Markdown 章节合并成带章号的小说稿</h1>
-<p>适合每章一个文件的稿件。文件只在浏览器中读取。工具按你指定的顺序拼接正文，为每个文件加一行章标题，保留正文里的 Markdown 标记。请保留源稿。</p>
+<p>书童导入整本稿件时，靠“第N章”这类章标题来分章。如果你的稿子是每章一个文件（Obsidian 库、Scrivener 导出、本地文件夹），先在这里按顺序合成一份带章号的 TXT，再导入。</p>
+<p><small>免费，在浏览器里运行 · 文件只在本页读取，不上传、不调用模型。</small></p>
+<section><h2>适合什么时候用</h2><p>你的正文分散在多个 .txt 或 .md 文件里，每个文件是一章，而书童的“我的原稿”导入一次只读一份稿件。已经有一份合并好的全稿时，不需要这个工具，直接用<a href="/ai-novel-writer/workbench/heading-audit/">章标题检查</a>看哪些行会被识别为章节。</p></section>
+<section><h2>合并章节文件</h2>
 <label for="chapter-files">选择章节文件</label><input id="chapter-files" type="file" accept=".txt,.md,text/plain,text/markdown" multiple>
 <p id="file-status" role="status"></p><ol id="chapter-order"></ol>
 <div class="controls"><button id="sample-files" type="button">载入两章练习稿</button><button id="build-draft" type="button" disabled>下载带章号的 TXT</button></div>
 <p id="import-proof" hidden>已按所选顺序生成 <span id="built-count"></span> 章。用副本打开导入预览，比对章数与各章首句。 <a href="https://github.com/EthanYoQ/Pagekin/discussions/997">查看仓库里一章与两章的实录</a></p>
-<h2>从原编辑器取出章节</h2><ol><li>用 Obsidian 时，选择库里正确的正文章节文件。资料和附件另存。</li><li>用 Scrivener 时，可通过 Compile 导出纯文本。手里已经有合并的全稿时，直接做<a href="../#manuscript-import">章标题检查</a>。</li><li>在书童的练习作品中打开导入预览，确认章数、顺序和每章首句，再保存。</li></ol>
-<p><a class="action" href="https://github.com/EthanYoQ/Pagekin/releases/latest">打开书童官方发行页，在导入预览检查新稿</a></p>
+</section>
+<section><h2>规则和限制</h2><ul><li>只接受 UTF-8 编码、非空的 .txt 和 .md 文件，所有文件合计不超过 8 MiB。GBK 等编码的文件会被拒绝，请先另存为 UTF-8。</li><li>章标题取自文件名（去掉扩展名）。每章输出为“第N章 文件名”，空一行后接正文，章与章之间空一行。N 按列表顺序从 1 开始。</li><li>文件名里已经带章号（如“第1章 雨夜.md”）时，输出会变成“第1章 第1章 雨夜”。先把文件改成只含标题的名字，或者合并后手动删掉重复部分。</li><li>列表顺序就是你选择时浏览器给出的顺序，常常按文件名排序，“10”可能排在“2”前面。下载前用“上移/下移”逐章核对。</li><li>正文原样保留，包括 Markdown 标记和正文里自带的小标题。下载的文件名是 numbered-manuscript.txt。</li></ul></section>
+<section><h2>在书童里怎么用</h2><p>在一本练习作品里打开导入，选择“我的原稿”，再选这份 TXT。导入预览会列出识别到的每一章和字数，确认无误前不会保存。书童按“第…章”、“Chapter 数字”和带这两种写法的 #/##/### 标题分章；第一个章标题之前的文字会单独成为一章。</p><p><a href="https://github.com/EthanYoQ/Pagekin/discussions/997">查看仓库里一章与两章的导入实录</a></p><p><a class="action" href="/ai-novel-writer/">下载书童 Windows / macOS 版（免费开源）</a></p></section>
+<section><h2>从原编辑器取出章节</h2><ol><li>Obsidian：选择库里正文章节的 .md 文件副本，设定、笔记和附件另外保存。</li><li>Scrivener：用 Compile 导出纯文本。如果 Compile 已经输出一整份稿件，就不用再合并，直接做<a href="/ai-novel-writer/workbench/heading-audit/">章标题检查</a>。</li><li>Word：每章单独一个文档时，先逐个另存为“纯文本 (.txt)”，编码选 UTF-8。</li></ol></section>
+<section><h2>相关页面</h2><ul><li><a href="/ai-novel-writer/workbench/heading-audit/">检查哪些行会被识别为章标题</a></li><li><a href="/ai-novel-writer/workbench/number-headings/">给只有标题的章节补上章号</a></li><li><a href="/ai-novel-writer/">书童：开源 AI 长篇小说写作软件</a></li></ul></section>
+<p><small>更新于 2026 年 12 月 11 日 · 作者 Ethan（EthanYoQ）</small></p>
 </main>
 </body>
 </html>

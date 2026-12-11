@@ -4,19 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>制作不剧透的小说试读包，另存作者底稿 | Pagekin</title>
-  <meta name="description" content="把试读片段、反馈问题和作者私密答案分别准备好，在本地下载独立的 Markdown 文件。">
+  <meta name="description" content="把试读片段和反馈问题整理成一份 Markdown 试读包，作者的伏笔答案和预定揭晓另存一份。可设置剧透词，出现在试读版里就拦下导出。全部在本地完成。">
+  <meta name="robots" content="index, follow, max-snippet:-1">
   <link rel="canonical" href="https://www.orz.md/ai-novel-writer/beta-reader-packet/">
   <link rel="alternate" hreflang="en" href="https://www.orz.md/en/ai-novel-writer/beta-reader-packet/">
   <link rel="alternate" hreflang="zh-CN" href="https://www.orz.md/ai-novel-writer/beta-reader-packet/">
-  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css">
+  <link rel="alternate" hreflang="x-default" href="https://www.orz.md/en/ai-novel-writer/beta-reader-packet/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pagekin">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://www.orz.md/ai-novel-writer/beta-reader-packet/">
+  <meta property="og:title" content="制作不剧透的小说试读包，另存作者底稿 | Pagekin">
+  <meta property="og:description" content="把试读片段和反馈问题整理成一份 Markdown 试读包，作者的伏笔答案和预定揭晓另存一份。可设置剧透词，出现在试读版里就拦下导出。全部在本地完成。">
+  <meta property="og:image" content="https://www.orz.md/assets/icons/pagekin-icon-256.png">
+  <link rel="icon" href="/assets/icons/pagekin-icon-256.png" type="image/png">
+  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css?v=20261211">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "制作不剧透的小说试读包，另存作者底稿", "description": "把试读片段和反馈问题整理成一份 Markdown 试读包，作者的伏笔答案和预定揭晓另存一份。可设置剧透词，出现在试读版里就拦下导出。全部在本地完成。", "url": "https://www.orz.md/ai-novel-writer/beta-reader-packet/", "inLanguage": "zh-CN", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Ethan", "alternateName": "EthanYoQ", "url": "https://www.orz.md/"}, "about": {"@type": "SoftwareApplication", "name": "Pagekin", "alternateName": "书童", "url": "https://www.orz.md/ai-novel-writer/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "书童", "item": "https://www.orz.md/ai-novel-writer/"}, {"@type": "ListItem", "position": 2, "name": "作者练习室", "item": "https://www.orz.md/ai-novel-writer/workbench/"}, {"@type": "ListItem", "position": 3, "name": "制作不剧透的小说试读包，另存作者底稿", "item": "https://www.orz.md/ai-novel-writer/beta-reader-packet/"}]}]}</script>
   <script defer src="/ai-novel-writer/outbound.js"></script>
-  <script defer src="/ai-novel-writer/author-entry.js"></script>
+  <script defer src="/ai-novel-writer/author-entry.js?v=20261211"></script>
 </head>
 <body>
-<nav><a href="/ai-novel-writer/">Pagekin</a><a href="/en/ai-novel-writer/beta-reader-packet/" lang="en">English</a></nav>
+<nav aria-label="当前位置"><span><a href="/ai-novel-writer/">书童</a> › <a href="/ai-novel-writer/workbench/">作者练习室</a></span><a href="/en/ai-novel-writer/beta-reader-packet/" hreflang="en" lang="en">English</a></nav>
 <main id="beta-reader-packet">
 <h1>制作不剧透的小说试读包，另存作者底稿</h1>
-<p>让试读者知道该反馈什么，同时保留第一次读到伏笔时的真实反应。文字只留在本页，作者答案单独导出。</p>
+<p>找人试读时，最有价值的是读者第一次读到时的真实反应。这里把发给读者的内容和只给自己看的答案分成两个文件，并在导出前检查试读版有没有漏出关键剧透。</p>
+<p><small>免费，在浏览器里运行 · 输入的文字只留在本页，不上传、不调用模型。</small></p>
+<section><h2>适合什么时候用</h2><p>你要把一两章发给试读者、编辑或写作群，想让对方回答具体问题，又不想因为附带的设定说明或备注提前泄底。</p></section>
+<section><h2>填写试读包</h2>
 <form id="reader-form">
 <label for="packet-title">暂定书名</label><input id="packet-title" maxlength="140" required>
 <label for="reader-excerpt">给试读者的片段或链接</label><textarea id="reader-excerpt" rows="6" required></textarea>
@@ -26,8 +40,12 @@
 <div class="controls"><button type="submit">下载试读包</button><button id="save-key" type="button">下载作者私密笔记</button></div>
 <p id="packet-status" role="status"></p></form>
 <p id="reader-next" hidden><a href="https://github.com/EthanYoQ/Pagekin/discussions/1185">对照仓库的双问题试读练习，检查读者能否独立回答</a></p>
-<h2>把试读反馈转成修改</h2><p>请试读者指出引发反应的句子或页码。先记下读者在哪里疑惑，再解释自己的用意。回到稿件里判断该改铺垫、措辞，还是揭晓时机。</p>
-<p><a class="action" href="https://github.com/EthanYoQ/Pagekin/discussions/531">看书童仓库里的真实审稿和修稿对照</a></p>
+</section>
+<section><h2>工具做什么</h2><ul><li>书名、片段和反馈问题都必填。导出的 reader-packet.md 只包含这三部分。</li><li>作者私密笔记永远不会写进试读包，要单独点“下载作者私密笔记”，得到 private-author-notes.md。</li><li>填了剧透词时，工具会在书名、片段和问题里按字面查找，不区分大小写。找到就拒绝导出，并提示你修改。它不会理解近义词或换种说法的泄底，需要你自己再读一遍。</li></ul></section>
+<section><h2>在书童里怎么用</h2><p>书童的“剧情与伏笔”记录每条伏笔和计划揭晓的章节，可以从那里摘出这次试读不能提前出现的词。片段可以用“导出 → 纯文本 TXT”或“分章 Markdown”取出，再粘贴到这里。</p><p><a class="action" href="/ai-novel-writer/">下载书童 Windows / macOS 版（免费开源）</a></p></section>
+<section><h2>把试读反馈转成修改</h2><ol><li>请试读者对每个反应指出具体的句子或页码。</li><li>先记下读者在哪里困惑、猜到了什么，再向对方解释你的本意。</li><li>回到稿件判断该改铺垫、措辞，还是揭晓的时机。</li></ol></section>
+<section><h2>相关页面</h2><ul><li><a href="https://github.com/EthanYoQ/Pagekin/discussions/531">书童仓库里的真实审稿和修稿对照</a></li><li><a href="/ai-novel-writer/workbench/">作者练习室：全部练习</a></li><li><a href="/ai-novel-writer/">书童：开源 AI 长篇小说写作软件</a></li></ul></section>
+<p><small>更新于 2026 年 12 月 11 日 · 作者 Ethan（EthanYoQ）</small></p>
 </main>
 </body>
 </html>
