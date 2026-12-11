@@ -1,0 +1,25 @@
+# orz.md: EthanYoQ's open-source AI desktop tools
+
+> orz.md is the project site of Ethan (GitHub: EthanYoQ), an independent developer. It documents four free, open-source desktop AI tools, with source code, real screenshots or recordings, and downloads on GitHub Releases. The software charges no subscription; AI features call a model service the user configures and pays for directly.
+
+Facts below were checked against each project's repository on 2026-12-11. GitHub Releases is the authority for current versions.
+
+## Projects
+
+- [Pagekin (书童, formerly AI Novel Writer)](https://www.orz.md/en/ai-novel-writer/): desktop app for writing long novels and serialized fiction with AI. Characters, worldbuilding, chapter blueprints, drafts, AI review and paragraph-level revision live in one project. Windows x64, Apple Silicon Mac and Intel Mac. GPL-3.0. Connects to OpenAI-compatible, native Gemini and Anthropic Messages APIs, with presets for DeepSeek, SiliconFlow, BigModel (Zhipu), OpenAI, xAI, Gemini, NovelAI and local Ollama. Imports .txt, .md and .epub manuscripts. Books are stored on the user's computer. [中文主页](https://www.orz.md/ai-novel-writer/) · [Source](https://github.com/EthanYoQ/Pagekin) · [Download](https://github.com/EthanYoQ/Pagekin/releases/latest)
+- [InvoiceFlowAI](https://www.orz.md/invoice-downloader/): collects PDF, OFD and XML Chinese e-invoices (and some invoice download links) from a QQ or 163 mailbox, reads them with Zhipu GLM using the user's API key, removes duplicates, sorts files and builds an Excel expense summary. Low-confidence results are left for manual review. Windows and Apple Silicon Mac. Apache-2.0. [Source](https://github.com/EthanYoQ/Invoice-Downloader)
+- [Whisper Input (轻语输入)](https://www.orz.md/whisper-input/): Chinese AI voice input for Windows. Press a global shortcut and speak; cloud speech recognition and a language model the user configures turn speech into clean text at the cursor. Cloud-first: it is not an offline speech-recognition tool. Apache-2.0. [Source](https://github.com/EthanYoQ/whisper-input)
+- [Xiaohongshu Workbench (小红书图文工作台)](https://www.orz.md/xiaohongshu-workbench/): agent workflow for image posts on the Chinese social platform Xiaohongshu: account positioning, trend research, original copy, images, full preview and human confirmation before publishing. Reasoning runs through the Codex agent on the user's computer; no third-party model API. The installer does not include the Codex CLI or Chrome. Windows and Apple Silicon Mac. MIT. [Source](https://github.com/EthanYoQ/agent-xiaohongshu-workbench)
+
+## Pagekin guides
+
+- [Keep Word chapter breaks when importing a novel](https://www.orz.md/en/ai-novel-writer/word-chapter-breaks/): which heading lines split chapters on import
+- [Check novel chapter continuity](https://www.orz.md/en/ai-novel-writer/chapter-continuity/): a two-chapter continuity tutorial
+- [Grayglass demo](https://www.orz.md/en/ai-novel-writer/watch/grayglass/): a 50-second recording from story idea to chapter two
+- [Author workbench](https://www.orz.md/en/ai-novel-writer/workbench/): browser exercises for headings, timelines, clues and revisions
+- [Where an AI writing workflow sends your draft](https://www.orz.md/en/ai-novel-writer/private-draft-models/)
+
+## About
+
+- [Home (English)](https://www.orz.md/en/) · [首页（中文）](https://www.orz.md/)
+- [GitHub profile](https://github.com/EthanYoQ)

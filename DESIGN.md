@@ -78,7 +78,11 @@
 
 ## 内容规则（GEO / SEO）
 
-- 保留 `<head>` 中全部 meta、canonical、OG 与两段 JSON-LD。**FAQ 的可见文字必须与 FAQPage JSON-LD 逐字一致**（JSON-LD 中同一问题的多段回答以单个空格连接）。
+- **首页是生成的，不要直接改 `index.html` 或 `en/index.html`。** 结构改 `tools/home.template`，文案改 `i18n.js`，然后运行 `python3 tools/build-home.py`，它会写出中文 `/` 和英文 `/en/` 两个静态页面（各自的 title、description、canonical、hreflang、OG 与 JSON-LD）。提交前运行 `python3 tools/build-home.py --check`。切换语言就是在两个网址之间跳转，搜索引擎和 AI 引擎能分别收录中英文首页。
+- 首页 JSON-LD 由脚本生成：Person、WebSite、ProfilePage、四个作品的 SoftwareApplication 列表，以及从 `faqQn` / `faqAn` 自动生成的 FAQPage，所以 FAQ 可见文字与 JSON-LD 永远一致。作品的许可证、系统和描述写在 `tools/build-home.py` 的 `PRODUCTS` 里，改版本或平台时一并更新。新增 FAQ：在模板加一个 `faq-item`，在 `i18n.js` 中英文都加 `faqQ5` / `faqA5`。
+- 只有书童 Pagekin 支持本机 Ollama；InvoiceFlowAI 用智谱 GLM，轻语输入是云端语音识别（cloud-first），小红书工作台由本机 Codex Agent 推理。**不要把“云端与本地模型自选”写成所有作品的共同特点。**
+- 根目录 `llms.txt` 是给 AI 引擎读的全站摘要，作品事实变化时同步更新。
+- **作者练习室（`/ai-novel-writer/workbench/` 和英文版）也是生成的。** 每页 `<!--tool-->` 与 `<!--/tool-->` 之间的表单和示例直接在页面里改；标题之外的说明、规则、“在书童桌面版里”、相关链接和 head 写在 `tools/build-workbench.py` 的 `PAGES` 里，改完运行 `python3 tools/build-workbench.py`（`--check` 用于提交前检查）。“在书童桌面版里”只写能在 Pagekin 源码中核实的功能。`workbench.js` 的章标题规则必须与 Pagekin 导入代码一致。
 - 每个作品的 `<h2>` 保留 GEO 长句（`novelTitle` / `invoiceTitle` / `whisperTitle` / `xhsTitle`），海报大字只是装饰。
 - 中英文文案维护在 `i18n.js`（严格 JSON，字体脚本会读取）；改一边必须改另一边，英文不得与中文定位冲突。
 - 引用 CSS/JS 时带 `?v=` 版本参数，改动样式或脚本时一并更新，并更新 `sitemap.xml` 的 `lastmod`。

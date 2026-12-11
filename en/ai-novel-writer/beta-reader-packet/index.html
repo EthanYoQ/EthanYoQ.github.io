@@ -4,19 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Create a spoiler-free beta reader packet for a novel | Pagekin</title>
-  <meta name="description" content="Assemble a first-read brief and separate author notes. Download the reader version without the private answer key or planned reveal.">
+  <meta name="description" content="Turn an excerpt and your questions into a Markdown beta reader packet, and save your planned reveals as a separate file. Set a spoiler phrase and export is blocked if it appears in the reader copy. Runs locally.">
+  <meta name="robots" content="index, follow, max-snippet:-1">
   <link rel="canonical" href="https://www.orz.md/en/ai-novel-writer/beta-reader-packet/">
   <link rel="alternate" hreflang="en" href="https://www.orz.md/en/ai-novel-writer/beta-reader-packet/">
   <link rel="alternate" hreflang="zh-CN" href="https://www.orz.md/ai-novel-writer/beta-reader-packet/">
-  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css">
+  <link rel="alternate" hreflang="x-default" href="https://www.orz.md/en/ai-novel-writer/beta-reader-packet/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pagekin">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://www.orz.md/en/ai-novel-writer/beta-reader-packet/">
+  <meta property="og:title" content="Create a spoiler-free beta reader packet for a novel | Pagekin">
+  <meta property="og:description" content="Turn an excerpt and your questions into a Markdown beta reader packet, and save your planned reveals as a separate file. Set a spoiler phrase and export is blocked if it appears in the reader copy. Runs locally.">
+  <meta property="og:image" content="https://www.orz.md/assets/icons/pagekin-icon-256.png">
+  <link rel="icon" href="/assets/icons/pagekin-icon-256.png" type="image/png">
+  <link rel="stylesheet" href="/ai-novel-writer/workbench/workbench.css?v=20261211">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Create a spoiler-free beta reader packet for a novel", "description": "Turn an excerpt and your questions into a Markdown beta reader packet, and save your planned reveals as a separate file. Set a spoiler phrase and export is blocked if it appears in the reader copy. Runs locally.", "url": "https://www.orz.md/en/ai-novel-writer/beta-reader-packet/", "inLanguage": "en", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Ethan", "alternateName": "EthanYoQ", "url": "https://www.orz.md/"}, "about": {"@type": "SoftwareApplication", "name": "Pagekin", "alternateName": "书童", "url": "https://www.orz.md/en/ai-novel-writer/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pagekin", "item": "https://www.orz.md/en/ai-novel-writer/"}, {"@type": "ListItem", "position": 2, "name": "Author workbench", "item": "https://www.orz.md/en/ai-novel-writer/workbench/"}, {"@type": "ListItem", "position": 3, "name": "Create a spoiler-free beta reader packet for a novel", "item": "https://www.orz.md/en/ai-novel-writer/beta-reader-packet/"}]}]}</script>
   <script defer src="/ai-novel-writer/outbound.js"></script>
-  <script defer src="/ai-novel-writer/author-entry.js"></script>
+  <script defer src="/ai-novel-writer/author-entry.js?v=20261211"></script>
 </head>
 <body>
-<nav><a href="/en/ai-novel-writer/">Pagekin</a><a href="/ai-novel-writer/beta-reader-packet/" lang="zh-CN">中文</a></nav>
+<nav aria-label="You are here"><span><a href="/en/ai-novel-writer/">Pagekin</a> › <a href="/en/ai-novel-writer/workbench/">Author workbench</a></span><a href="/ai-novel-writer/beta-reader-packet/" hreflang="zh-CN" lang="zh-CN">中文</a></nav>
 <main id="beta-reader-packet">
 <h1>Create a spoiler-free beta reader packet for a novel</h1>
-<p>Give the reader a clear job while preserving the first-read experience. Everything you type stays in this tab. The tool formats Markdown locally and keeps the author notes separate.</p>
+<p>What you want from a beta reader is their honest first-read reaction. This keeps what the reader sees and what only you should see in two separate files, and checks the reader copy for a spoiler before it is exported.</p>
+<p><small>Free, runs in your browser · What you type stays in this tab. Nothing is uploaded and no model is called.</small></p>
+<section><h2>When to use it</h2><p>You are sending a chapter or two to beta readers, an editor or a critique group. You want answers to specific questions without leaking the twist through a setting note or a stray comment.</p></section>
+<section><h2>Fill in the packet</h2>
 <form id="reader-form">
 <label for="packet-title">Working title</label><input id="packet-title" maxlength="140" required>
 <label for="reader-excerpt">Excerpt or excerpt link intended for the reader</label><textarea id="reader-excerpt" rows="6" required></textarea>
@@ -26,8 +40,12 @@
 <div class="controls"><button type="submit">Download reader packet</button><button id="save-key" type="button">Download private notes</button></div>
 <p id="packet-status" role="status"></p></form>
 <p id="reader-next" hidden><a href="https://github.com/EthanYoQ/Pagekin/discussions/1185">Compare your questions with the two-question first-read exercise on GitHub</a></p>
-<h2>Turn reader feedback into revision</h2><p>Ask for the page or sentence that caused each reaction. Record where a reader was confused before giving your explanation. Decide whether the next edit changes setup, wording or the timing of a reveal.</p>
-<p><a class="action" href="https://github.com/EthanYoQ/Pagekin/discussions/991">See a real revision comparison in the Pagekin repository</a></p>
+</section>
+<section><h2>What the tool does</h2><ul><li>Title, excerpt and questions are required. The exported reader-packet.md contains only those three parts.</li><li>Your private notes are never added to the reader packet. Download them separately as private-author-notes.md.</li><li>If you set a spoiler phrase, the tool looks for it in the title, excerpt and questions as a literal, case-insensitive match. If it is found, export is blocked until you edit the copy. It cannot catch paraphrases or synonyms, so read the packet once more yourself.</li></ul></section>
+<section><h2>In the Pagekin desktop app</h2><p>Pagekin’s Plot &amp; threads view records each open thread and the chapter where you plan to resolve it, which is a good place to pick the phrases this excerpt must not reveal. Export the excerpt as plain text TXT or split Markdown and paste it here.</p><p><a class="action" href="/en/ai-novel-writer/">Download Pagekin for Windows or macOS (free and open source)</a></p></section>
+<section><h2>Turn reader feedback into revision</h2><ol><li>Ask for the page or sentence behind each reaction.</li><li>Record where a reader was confused or what they guessed before you explain your intent.</li><li>Decide whether the next edit changes setup, wording or the timing of a reveal.</li></ol></section>
+<section><h2>Related pages</h2><ul><li><a href="https://github.com/EthanYoQ/Pagekin/discussions/991">A real revision comparison in the Pagekin repository</a></li><li><a href="/en/ai-novel-writer/workbench/">All author workbench exercises</a></li><li><a href="/en/ai-novel-writer/">Pagekin: open-source AI app for long-form fiction</a></li></ul></section>
+<p><small>Updated December 11, 2026 · by Ethan (EthanYoQ)</small></p>
 </main>
 </body>
 </html>

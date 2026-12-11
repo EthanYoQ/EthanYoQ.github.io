@@ -7,35 +7,15 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-  /* ---------- 语言 ---------- */
-  const description = $('meta[name="description"]');
-  const buttons = $$("[data-lang]");
-  let words = [];
+  /* ---------- 语言 ----------
+     文案由 tools/build-home.py 静态渲染：/ 是中文，/en/ 是英文，切换语言就是跳转页面。
+     这里只读取页面语言供气泡轮播使用，并记住访客的选择，让作品详情页（project.js）沿用。 */
+  const language = document.documentElement.lang.startsWith("en") ? "en" : "zh";
+  const words = (copy[language] || copy.zh).bubbleWords || [];
   let wordIndex = 0;
-  function setLanguage(language) {
-    const dict = copy[language] || copy.zh;
-    document.documentElement.lang = language === "zh" ? "zh-CN" : "en";
-    document.title = dict.pageTitle;
-    description?.setAttribute("content", dict.pageDescription);
-    $$("[data-i18n]").forEach((el) => { if (dict[el.dataset.i18n] != null) el.textContent = dict[el.dataset.i18n]; });
-    $$("[data-i18n-html]").forEach((el) => { if (dict[el.dataset.i18nHtml] != null) el.innerHTML = dict[el.dataset.i18nHtml]; });
-    $$("[data-i18n-aria]").forEach((el) => { if (dict[el.dataset.i18nAria] != null) el.setAttribute("aria-label", dict[el.dataset.i18nAria]); });
-    $$("[data-i18n-alt]").forEach((el) => { if (dict[el.dataset.i18nAlt] != null) el.setAttribute("alt", dict[el.dataset.i18nAlt]); });
-    const pagekinProduct = language === "en" ? "/en/ai-novel-writer/" : "/ai-novel-writer/";
-    $$("[data-pagekin-product]").forEach((el) => el.setAttribute("href", pagekinProduct));
-    $$("[data-pagekin-guide]").forEach((el) => el.setAttribute("href", language === "en" ? pagekinProduct + "#demo" : "/ai-novel-writer/#demo"));
-    buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === language)));
-    $$("[data-contact]").forEach((el) => { el.hidden = el.dataset.contact !== language; });
-    words = dict.bubbleWords || [];
-    wordIndex = 0;
-    const bubble = $("#bubble");
-    if (bubble && words.length) bubble.textContent = words[0];
-    try { localStorage.setItem("ethan-site-language", language); } catch (e) { /* 隐私模式下忽略 */ }
-  }
-  buttons.forEach((b) => b.addEventListener("click", () => setLanguage(b.dataset.lang)));
-  let saved = "zh";
-  try { saved = localStorage.getItem("ethan-site-language") === "en" ? "en" : "zh"; } catch (e) { /* 忽略 */ }
-  setLanguage(saved);
+  const rememberLanguage = (value) => { try { localStorage.setItem("ethan-site-language", value); } catch (e) { /* 隐私模式下忽略 */ } };
+  rememberLanguage(language);
+  $$(".language-switch a[hreflang]").forEach((a) => a.addEventListener("click", () => rememberLanguage(a.hreflang.startsWith("en") ? "en" : "zh")));
 
   /* ---------- 进入动效 ---------- */
   const reveals = $$(".reveal");
@@ -150,7 +130,6 @@
   addEventListener("resize", () => { setSticks(); lastProbe = -1; });
   addEventListener("load", setSticks);
   if (document.fonts?.ready) document.fonts.ready.then(setSticks);
-  buttons.forEach((b) => b.addEventListener("click", () => requestAnimationFrame(setSticks)));
 
   /* ---------- 视频：进入视口播放，离开暂停 ---------- */
   const videos = $$("video[data-autoplay]");

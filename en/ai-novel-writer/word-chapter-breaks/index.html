@@ -4,33 +4,65 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Keep Word chapter breaks when importing a novel into Pagekin</title>
-  <meta name="description" content="Compare two Word manuscripts with identical prose. Download both examples, convert a copy to plain text, and check which chapter headings Pagekin recognizes.">
+  <meta name="description" content="Pagekin does not open DOCX files. Save Word as UTF-8 TXT and start each chapter with a line like “Chapter 1: Title” or “第1章”. Title-only headings import as one chapter. Two downloadable examples show the difference.">
+  <meta name="robots" content="index, follow, max-snippet:-1">
   <link rel="canonical" href="https://www.orz.md/en/ai-novel-writer/word-chapter-breaks/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="EthanYoQ">
+  <meta property="og:url" content="https://www.orz.md/en/ai-novel-writer/word-chapter-breaks/">
+  <meta property="og:title" content="Keep Word chapter breaks when importing a novel into Pagekin">
+  <meta property="og:description" content="Save Word as UTF-8 TXT and put “Chapter 1: Title” on its own line. Title-only headings import as one chapter.">
+  <meta property="og:image" content="https://www.orz.md/ai-novel-writer/workbench/media/numbered.png">
+  <link rel="icon" href="/assets/icons/pagekin-icon-256.png" type="image/png">
   <link rel="stylesheet" href="/home.css">
   <link rel="stylesheet" href="/project.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"TechArticle","headline":"Keep Word chapter breaks when importing a novel into Pagekin","url":"https://www.orz.md/en/ai-novel-writer/word-chapter-breaks/","inLanguage":"en","dateModified":"2026-12-11","author":{"@type":"Person","name":"Ethan","alternateName":"EthanYoQ","url":"https://www.orz.md/"},"about":{"@type":"SoftwareApplication","name":"Pagekin","alternateName":["书童","AI Novel Writer"],"url":"https://www.orz.md/en/ai-novel-writer/","operatingSystem":"Windows, macOS","applicationCategory":"DesktopApplication"},"proficiencyLevel":"Beginner"}
+  </script>
 </head>
 <body>
-  <header class="site-header"><nav class="nav shell" aria-label="Main navigation"><a class="brand" href="/">Ethan AI Lab</a><div class="nav-links"><a href="/en/ai-novel-writer/">Pagekin</a></div></nav></header>
+  <header class="site-header"><nav class="nav shell" aria-label="Main navigation"><a class="brand" href="/en/">EthanYoQ</a><div class="nav-links"><a href="/en/ai-novel-writer/">Pagekin</a><a href="/en/ai-novel-writer/workbench/">Author workbench</a></div></nav></header>
   <main><article class="watch-shell"><div class="watch-copy">
     <h1>Keep Word chapter breaks when importing a novel into Pagekin</h1>
-    <p>If your two chapters appear as one, open the plain-text copy and check the heading lines. Word can display a chapter title in a heading style, but that style disappears when you save as plain text. In our <em>Grayglass</em> test, adding a chapter number to each heading let Pagekin 1.5.3 split the same prose into two chapters.</p>
-    <h2>Compare the two manuscripts</h2>
-    <p>Use the TXT samples to try the import preview immediately. The Word files let you repeat the conversion using your own editor.</p>
-    <details open><summary><strong>Example A — title-only headings</strong></summary>
+    <p><strong>Short answer:</strong> Pagekin imports <code>.txt</code>, <code>.md</code> and <code>.epub</code> files, not <code>.docx</code>. Save a copy of your Word manuscript as UTF-8 plain text. Then make sure every chapter starts with its own line that begins with <code>Chapter</code> and a number, such as <code>Chapter 1: The Ferry Receipt</code>. Word heading styles are lost in plain text, so a line that holds only a title, such as <code>The Ferry Receipt</code>, does not start a new chapter. A manuscript with only title lines imports as a single chapter named after the file.</p>
+
+    <h2>Which heading lines start a new chapter?</h2>
+    <p>Pagekin checks each line of the text file after trimming spaces. A line starts a new chapter if it begins with one of these patterns. Whatever follows the number and an optional <code>:</code>, <code>-</code>, <code>—</code> or <code>·</code> becomes the chapter title.</p>
+    <table>
+      <thead><tr><th>Heading line in the TXT</th><th>Result in the import preview</th></tr></thead>
+      <tbody>
+        <tr><td><code>Chapter 1: The Ferry Receipt</code></td><td>New chapter 1, titled <em>The Ferry Receipt</em></td></tr>
+        <tr><td><code>CHAPTER 12 Locker Nine</code></td><td>New chapter 12, titled <em>Locker Nine</em> (case does not matter)</td></tr>
+        <tr><td><code>Chapter 3</code></td><td>New chapter 3, titled <em>Chapter 3</em></td></tr>
+        <tr><td><code>## Chapter 4: The Archive</code></td><td>New chapter 4 (a Markdown heading with one to three <code>#</code> marks also works)</td></tr>
+        <tr><td><code>第1章 渡口收据</code> or <code>第十二章</code></td><td>New chapter for Chinese manuscripts</td></tr>
+        <tr><td><code>The Ferry Receipt</code></td><td>Not a heading: treated as prose</td></tr>
+        <tr><td><code>Chapter One</code>, <code>Chapter IV</code>, <code>1. The Ferry Receipt</code>, <code>Part 2</code></td><td>Not a heading: write the number in digits after <code>Chapter</code></td></tr>
+      </tbody>
+    </table>
+    <p>Text before the first heading, such as a title page, dedication or contents list, becomes an extra chapter at the start. Delete it from the working copy before you import.</p>
+
+    <h2>Compare the two example manuscripts</h2>
+    <p>Both files contain the same two chapters of the fictional story <em>Grayglass</em>. Try the plain-text files in the import preview straight away, or use the Word files to repeat the conversion in your own editor.</p>
+    <details open><summary><strong>Example A: title-only headings</strong></summary>
       <p>The headings read <em>The Ferry Receipt</em> and <em>Locker Nine</em>. Pagekin previewed one chapter named after the TXT file.</p>
       <p><a href="https://raw.githubusercontent.com/EthanYoQ/Pagekin/8394d9a0de3128076b958a092f97440a9d17e721/docs/examples/grayglass-import/titles-only.docx">Download Word example A</a> · <a href="https://raw.githubusercontent.com/EthanYoQ/Pagekin/8394d9a0de3128076b958a092f97440a9d17e721/docs/examples/grayglass-import/titles-only.txt">Open plain-text example A</a></p>
     </details>
-    <details open><summary><strong>Example B — numbered headings</strong></summary>
+    <details open><summary><strong>Example B: numbered headings</strong></summary>
       <p>The headings read <code>Chapter 1: The Ferry Receipt</code> and <code>Chapter 2: Locker Nine</code>, each on its own line. The preview showed <em>The Ferry Receipt</em> (148 words) followed by <em>Locker Nine</em> (133 words).</p>
       <p><a href="https://raw.githubusercontent.com/EthanYoQ/Pagekin/8394d9a0de3128076b958a092f97440a9d17e721/docs/examples/grayglass-import/numbered.docx">Download Word example B</a> · <a href="https://raw.githubusercontent.com/EthanYoQ/Pagekin/8394d9a0de3128076b958a092f97440a9d17e721/docs/examples/grayglass-import/numbered.txt">Open plain-text example B</a></p>
     </details>
-    <h2>Check your own manuscript</h2>
+    <figure><img src="/ai-novel-writer/workbench/media/numbered.png" alt="Pagekin 1.5.3 import preview listing The Ferry Receipt followed by Locker Nine" width="522" height="160" loading="lazy"><figcaption>Example B in the Pagekin 1.5.3 import preview: two chapters in their original order.</figcaption></figure>
+
+    <h2>Prepare your own manuscript</h2>
     <ol>
-      <li>Keep the original DOCX for its formatting, comments, and tracked changes. In a working copy, put each chapter number and title on a separate line above its prose.</li>
-      <li>In desktop Word, save the working copy as plain text and choose UTF-8. Open the TXT and check both heading lines and any accented characters.</li>
-      <li>Open the import dialog in a Pagekin practice book, choose <strong>My manuscript</strong>, and select the TXT. Compare the chapter titles and their order with your original. You can close the preview before saving anything.</li>
+      <li>Keep the original DOCX for its formatting, comments and tracked changes. Work on a copy.</li>
+      <li>In the copy, delete the title page and contents list. Put each chapter heading on its own line, starting with <code>Chapter</code> and a number in digits, for example <code>Chapter 7: The Lighthouse</code>. If you have many chapters, <a href="/en/ai-novel-writer/workbench/number-headings/">add the numbers in the browser</a> after converting to text.</li>
+      <li>In desktop Word, choose <strong>File → Save As → Plain Text (.txt)</strong> and pick <strong>Unicode (UTF-8)</strong> encoding. Open the TXT and check the heading lines and any accented characters.</li>
+      <li>Paste the text into the <a href="/en/ai-novel-writer/workbench/heading-audit/">chapter heading check</a> to list the lines Pagekin will treat as headings.</li>
+      <li>In a Pagekin practice book, open the import dialog, choose <strong>My manuscript</strong> and select the TXT. Compare the chapter titles and their order with your original. You can close the preview without saving anything.</li>
     </ol>
-    <p><a href="https://github.com/EthanYoQ/Pagekin/discussions/997">Read the test method and Pandoc conversion command</a> or <a href="/en/ai-novel-writer/#install">install Pagekin for Windows or macOS</a>.</p>
+    <p>The heading rules on this page match the Pagekin import code in versions 1.5.3 to 1.5.5 (checked December 11, 2026). The screenshots and word counts come from the 1.5.3 test. <a href="https://github.com/EthanYoQ/Pagekin/discussions/997">Read the test method and the Pandoc conversion command</a>, <a href="/en/ai-novel-writer/chapter-file-assembler/">combine separate chapter files into one manuscript</a>, or <a href="/en/ai-novel-writer/#install">install Pagekin for Windows or macOS</a>.</p>
   </div></article></main>
 </body>
 </html>
