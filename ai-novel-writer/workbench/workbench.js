@@ -1,7 +1,9 @@
 /* These are local editorial exercises. They do not call a model or upload text. */
 const lines = value => value.split(/\r?\n/).map(line => line.trim()).filter(Boolean);
 const rows = value => lines(value).map(line => line.split("|").map(cell => cell.trim()));
-const chapterPattern = /^(?:chapter\s+\d+\b|第[零〇一二三四五六七八九十百千两\d]+[章节回])/i;
+/* Mirrors Pagekin's import rules (electron/controllers/import-controller.ts, 1.5.3–1.5.5):
+   a line starting with 第…章, "Chapter" + digits, or a #–### Markdown heading holding either. */
+const chapterPattern = /^(?:#{1,3}\s+)?(?:第[一二三四五六七八九十百千零\d]+章|chapter\s+\d+)/i;
 function numberedSections(text, en) {
   let count = 0;
   return text.split(/\r?\n/).map(line => {
