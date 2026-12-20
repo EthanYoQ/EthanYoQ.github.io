@@ -51,14 +51,13 @@
         <div class="bubble" id="bubble" data-font="kai" aria-hidden="true">orz</div>
         <div class="husky" id="husky"><img src="/assets/brand/ethan.png" alt="Ethan 的头像：戴墨镜的哈士奇" data-i18n-alt="avatarAlt" width="460" height="460" fetchpriority="high"></div>
         <a class="orb o1" href="#novel" aria-label="书童 Pagekin"><img src="/assets/icons/pagekin-icon-256.png" alt="" width="80" height="80"></a>
-        <a class="orb o2" href="#invoice" aria-label="InvoiceFlowAI"><img src="/assets/icons/invoiceflowai.png" alt="" width="80" height="80"></a>
         <a class="orb o3" href="#whisper" aria-label="Whisper Input"><img src="/assets/icons/whisper-input.png" alt="" width="64" height="64"></a>
       </div>
       <div class="marquee" aria-hidden="true"><div class="track" id="track" data-font="smiley">
-        <span>书童 Pagekin<i></i>InvoiceFlowAI<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
-        <span>书童 Pagekin<i></i>InvoiceFlowAI<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
-        <span>书童 Pagekin<i></i>InvoiceFlowAI<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
-        <span>书童 Pagekin<i></i>InvoiceFlowAI<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
+        <span>书童 Pagekin<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
+        <span>书童 Pagekin<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
+        <span>书童 Pagekin<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
+        <span>书童 Pagekin<i></i>Whisper Input<i></i>小红书工作台<i></i></span>
       </div></div>
     </section>
 
@@ -86,29 +85,9 @@
         </div>
       </article>
 
-      <article class="field invoice" id="invoice">
-        <div class="stage" data-depth>
-          <div class="bignum" aria-hidden="true" data-font="smiley">02</div>
-          <figure class="win main" data-layer="1"><video muted loop playsinline preload="none" poster="/assets/shots/invoice-result.webp?v=20261002-img2" width="1280" height="900" aria-label="InvoiceFlowAI 软件界面" data-i18n-aria="invoiceScreenAlt" data-autoplay><source src="/assets/video/invoiceflowai.mp4" type="video/mp4"></video><span class="badge"><span data-i18n="realDemo">真实录屏</span>&nbsp;·&nbsp;<span data-i18n="sixtySeconds">60 秒</span></span></figure>
-          <figure class="win sub" data-layer="2"><img src="/assets/shots/invoice-process.webp?v=20261002-img2" alt="InvoiceFlowAI 处理中心界面" data-i18n-alt="invoiceProcessAlt" width="1280" height="900" loading="lazy"></figure>
-        </div>
-        <div class="copy">
-          <span class="tag"><b data-font="smiley">02</b><span data-i18n="tagFlagship">主力作品</span></span>
-          <div class="poster" data-font="smiley" data-i18n-html="posterInvoice" aria-hidden="true">发票<br>一键整理</div>
-          <h2 data-i18n="invoiceTitle">把邮箱里的发票，一次整理清楚。</h2>
-          <p data-i18n="invoiceBody">InvoiceFlowAI 批量收集电子发票，识别关键信息、去重并分类，最后生成 Excel 汇总。适合发票很多、来源分散，又不想逐张下载和手工录入的人。</p>
-          <ul class="chips"><li data-i18n="invoiceFeature1">邮箱附件批量收集</li><li data-i18n="invoiceFeature2">发票识别、去重与分类</li><li data-i18n="invoiceFeature3">Excel 报销汇总</li></ul>
-          <div class="actions">
-            <a class="btn fill" href="/invoice-downloader/"><span data-i18n="learnProject">了解这个作品</span><span class="icon i-arrow-right" aria-hidden="true"></span></a>
-            <a class="btn line" href="/invoice-downloader/demo/"><span class="icon i-play" aria-hidden="true"></span><span data-i18n="demoLabel">观看演示</span></a>
-            <a class="btn line" href="https://github.com/EthanYoQ/Invoice-Downloader" target="_blank" rel="noreferrer"><span data-i18n="viewSource">查看源码</span><span class="icon i-arrow-up-right" aria-hidden="true"></span></a>
-          </div>
-        </div>
-      </article>
-
     <section class="pale" id="whisper">
       <div class="copy">
-        <span class="tag"><b data-font="smiley">03</b><span data-i18n="whisperName">AI 语音输入法</span></span>
+        <span class="tag"><b data-font="smiley">02</b><span data-i18n="whisperName">AI 语音输入法</span></span>
         <div class="poster" data-font="smiley" data-i18n-html="posterWhisper" aria-hidden="true">说话<br>成字</div>
         <h2 data-i18n="whisperTitle">按住说话，松开就得到可以继续使用的文字。</h2>
         <p data-i18n="whisperBody">Whisper Input 是一个 Windows 桌面语音输入工具。按下快捷键开始口述，松开后完成转写与整理，并把结果插入当前光标位置。适合写作、聊天和任何不想长时间敲键盘的场景。</p>

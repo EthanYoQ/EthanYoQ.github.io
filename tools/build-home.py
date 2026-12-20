@@ -37,17 +37,6 @@ PRODUCTS = [
         },
     },
     {
-        "name": "InvoiceFlowAI", "alt": ["Invoice-Downloader", "发票一键整理"],
-        "url": {"zh": "/invoice-downloader/", "en": "/invoice-downloader/"},
-        "repo": "https://github.com/EthanYoQ/Invoice-Downloader",
-        "os": "Windows, macOS", "category": "BusinessApplication",
-        "license": "https://www.apache.org/licenses/LICENSE-2.0",
-        "desc": {
-            "zh": "从 QQ 或 163 邮箱批量收集 PDF、OFD、XML 电子发票，用智谱 GLM 识别、去重、分类，并生成 Excel 报销汇总。",
-            "en": "Collects PDF, OFD and XML e-invoices from a QQ or 163 mailbox, reads them with Zhipu GLM, removes duplicates, sorts them and builds an Excel expense summary.",
-        },
-    },
-    {
         "name": "Whisper Input", "alt": ["轻语输入", "AI 语音输入法"],
         "url": {"zh": "/whisper-input/", "en": "/whisper-input/"},
         "repo": "https://github.com/EthanYoQ/whisper-input",

@@ -1,8 +1,8 @@
 /* 中英文文案词典（严格 JSON；改文案后请运行 tools/build-fonts.py 更新字体子集） */
 window.SITE_COPY = {
   "zh": {
-    "pageTitle": "EthanYoQ 的开源 AI 桌面工具｜书童 Pagekin、InvoiceFlowAI、轻语输入",
-    "pageDescription": "独立开发者 Ethan（EthanYoQ）的作品站：书童 Pagekin 写长篇小说，InvoiceFlowAI 把邮箱电子发票整理成 Excel，轻语输入把中文口述变成文字，另有小红书图文工作台。全部开源免费，附真实截图、演示与下载。",
+    "pageTitle": "EthanYoQ 的开源 AI 桌面工具｜书童 Pagekin、轻语输入、小红书工作台",
+    "pageDescription": "独立开发者 Ethan（EthanYoQ）的作品站：书童 Pagekin 写长篇小说，轻语输入把中文口述变成文字，另有小红书图文工作台。全部开源免费，附真实截图、演示与下载。",
     "skip": "跳到作品",
     "navLabel": "主导航",
     "languageLabel": "语言",
@@ -14,12 +14,12 @@ window.SITE_COPY = {
     "faqLead": "关于作品、费用、数据去向和支持系统的直接回答。",
     "faqQ1": "Ethan（EthanYoQ）是谁？orz.md 上有哪些作品？",
     "faqA1_1": "Ethan（GitHub：EthanYoQ）是独立开发者，把工作中反复出现的步骤做成开源的桌面 AI 工具。orz.md 是他的作品站，每个作品都附源码、真实截图或录屏，以及 GitHub Releases 下载入口。",
-    "faqA1_2": "目前有四款：书童 Pagekin，AI 长篇小说写作软件（Windows / macOS，GPL-3.0）；InvoiceFlowAI，邮箱电子发票整理与 Excel 汇总（Windows / Apple Silicon Mac，Apache-2.0）；轻语输入 Whisper Input，中文 AI 语音输入（Windows，Apache-2.0）；小红书图文工作台，Agent 内容工作流（Windows / Apple Silicon Mac，MIT）。",
+    "faqA1_2": "目前有三款：书童 Pagekin，AI 长篇小说写作软件（Windows / macOS，GPL-3.0）；轻语输入 Whisper Input，中文 AI 语音输入（Windows，Apache-2.0）；小红书图文工作台，Agent 内容工作流（Windows / Apple Silicon Mac，MIT）。",
     "faqQ2": "这些工具收费吗？和订阅制 AI 软件有什么不同？",
     "faqA2_1": "软件本身免费、源码公开，没有会员和按月订阅。AI 功能调用你自己配置的模型服务，费用按用量直接付给服务商。",
-    "faqA2_2": "各工具使用的模型不同：书童 Pagekin 可接 DeepSeek、OpenAI、Gemini 等云端接口，也可接本机 Ollama；InvoiceFlowAI 用智谱 GLM 识别发票，需要自己的 API Key；轻语输入使用你配置的云端语音识别和大模型，不是离线输入法；小红书工作台由本机的 Codex Agent 完成推理，不接第三方模型 API。",
+    "faqA2_2": "各工具使用的模型不同：书童 Pagekin 可接 DeepSeek、OpenAI、Gemini 等云端接口，也可接本机 Ollama；轻语输入使用你配置的云端语音识别和大模型，不是离线输入法；小红书工作台由本机的 Codex Agent 完成推理，不接第三方模型 API。",
     "faqQ3": "可以直接下载吗？支持哪些系统？",
-    "faqA3": "可以，四款都在 GitHub Releases 提供安装包。书童 Pagekin 支持 Windows x64、Apple Silicon Mac 和 Intel Mac；InvoiceFlowAI 与小红书工作台支持 Windows 和 Apple Silicon Mac；轻语输入目前只支持 Windows。小红书工作台的安装包不含 Codex CLI 和 Chrome，需要先自行准备。",
+    "faqA3": "可以，三款都在 GitHub Releases 提供安装包。书童 Pagekin 支持 Windows x64、Apple Silicon Mac 和 Intel Mac；小红书工作台支持 Windows 和 Apple Silicon Mac；轻语输入目前只支持 Windows。小红书工作台的安装包不含 Codex CLI 和 Chrome，需要先自行准备。",
     "heroTitle": "Ethan, 这是一个 AI 从业者的试验田。",
     "heroLead": "我把真实工作中的重复步骤，做成可以下载、可以验证、也可以一起改进的 AI 工具。这里记录每一件作品为什么做、现在能做什么，以及它如何真实运行。",
     "viewWork": "查看我的作品",
@@ -38,7 +38,7 @@ window.SITE_COPY = {
     "openXhsDetailsLabel": "打开 AI 小红书工作台详情",
     "novelDemoPosterAlt": "Pagekin 1.3.2 AI 角色截图",
     "invoiceDemoPosterAlt": "InvoiceFlowAI 真实演示封面",
-    "productIndexLabel": "四件作品",
+    "productIndexLabel": "三件作品",
     "indexNovel": "书童 Pagekin",
     "indexNovelNote": "设定、章节、审稿和修订",
     "indexXhs": "AI 小红书工作台",
@@ -105,7 +105,6 @@ window.SITE_COPY = {
     "bubbleWords": [
       "orz",
       "写长篇",
-      "理发票",
       "说话成字",
       "Hi!"
     ],
@@ -122,12 +121,12 @@ window.SITE_COPY = {
     "novelDemoVersion": "1.3.0 历史实录",
     "novelDemoDuration": "32 秒",
     "brandLabel": "EthanYoQ 首页",
-    "faqQ4": "我的稿件、邮件和录音会发到哪里？",
-    "faqA4": "项目文件保存在你自己的电脑上，只有调用云端模型时，相关内容才会发给你配置的服务商。书童 Pagekin 会发送生成所需的提示词和故事上下文，模型指向本机 Ollama 时则在本机处理；InvoiceFlowAI 在本地处理邮件和发票文件，启用 GLM 识别时会把发票图片发给智谱；轻语输入会把录音发给云端语音识别服务，再把识别文字发给大模型整理。"
+    "faqQ4": "我的稿件和录音会发到哪里？",
+    "faqA4": "项目文件保存在你自己的电脑上，只有调用云端模型时，相关内容才会发给你配置的服务商。书童 Pagekin 会发送生成所需的提示词和故事上下文，模型指向本机 Ollama 时则在本机处理；轻语输入会把录音发给云端语音识别服务，再把识别文字发给大模型整理。"
   },
   "en": {
-    "pageTitle": "EthanYoQ | Open-source AI desktop tools: Pagekin, InvoiceFlowAI, Whisper Input",
-    "pageDescription": "Independent developer Ethan (EthanYoQ) builds free, open-source AI desktop tools: Pagekin for writing long novels, InvoiceFlowAI for turning emailed invoices into an Excel summary, Whisper Input for Chinese dictation, and a Xiaohongshu content workbench.",
+    "pageTitle": "EthanYoQ | Open-source AI desktop tools: Pagekin, Whisper Input, Xiaohongshu Workbench",
+    "pageDescription": "Independent developer Ethan (EthanYoQ) builds free, open-source AI desktop tools: Pagekin for writing long novels, Whisper Input for Chinese dictation, and a Xiaohongshu content workbench.",
     "skip": "Skip to work",
     "navLabel": "Main navigation",
     "languageLabel": "Language",
@@ -139,12 +138,12 @@ window.SITE_COPY = {
     "faqLead": "Straight answers about the projects, costs, where your data goes and which systems are supported.",
     "faqQ1": "Who is Ethan (EthanYoQ), and what projects are on orz.md?",
     "faqA1_1": "Ethan (EthanYoQ on GitHub) is an independent developer who turns repetitive work into open-source AI desktop tools. orz.md is his project site. Each project links to its source code, real screenshots or recordings, and downloads on GitHub Releases.",
-    "faqA1_2": "There are four projects: Pagekin, AI software for writing long novels (Windows and macOS, GPL-3.0); InvoiceFlowAI, which sorts emailed Chinese e-invoices into an Excel summary (Windows and Apple Silicon Macs, Apache-2.0); Whisper Input, AI voice input for Chinese (Windows, Apache-2.0); and Xiaohongshu Workbench, an agent workflow for posts on the Chinese social platform Xiaohongshu (Windows and Apple Silicon Macs, MIT).",
+    "faqA1_2": "There are three projects: Pagekin, AI software for writing long novels (Windows and macOS, GPL-3.0); Whisper Input, AI voice input for Chinese (Windows, Apache-2.0); and Xiaohongshu Workbench, an agent workflow for posts on the Chinese social platform Xiaohongshu (Windows and Apple Silicon Macs, MIT).",
     "faqQ2": "Do these tools cost anything? How are they different from subscription AI apps?",
     "faqA2_1": "The software is free and open source, with no membership or monthly subscription. AI features call a model service you configure, and you pay that provider directly for what you use.",
-    "faqA2_2": "Each tool uses a different model setup. Pagekin works with cloud APIs such as DeepSeek, OpenAI and Gemini, or a local Ollama model. InvoiceFlowAI reads invoices with Zhipu GLM and needs your own API key. Whisper Input uses the cloud speech-recognition and language-model services you configure; it is not an offline tool. Xiaohongshu Workbench runs its reasoning through the Codex agent on your computer and connects to no third-party model API.",
+    "faqA2_2": "Each tool uses a different model setup. Pagekin works with cloud APIs such as DeepSeek, OpenAI and Gemini, or a local Ollama model. Whisper Input uses the cloud speech-recognition and language-model services you configure; it is not an offline tool. Xiaohongshu Workbench runs its reasoning through the Codex agent on your computer and connects to no third-party model API.",
     "faqQ3": "Can I download them? Which operating systems are supported?",
-    "faqA3": "Yes. All four publish installers on GitHub Releases. Pagekin supports Windows x64, Apple Silicon Macs and Intel Macs. InvoiceFlowAI and Xiaohongshu Workbench support Windows and Apple Silicon Macs. Whisper Input currently supports Windows only. The Xiaohongshu Workbench installer does not include the Codex CLI or Chrome, so install those first.",
+    "faqA3": "Yes. All three publish installers on GitHub Releases. Pagekin supports Windows x64, Apple Silicon Macs and Intel Macs. Xiaohongshu Workbench supports Windows and Apple Silicon Macs. Whisper Input currently supports Windows only. The Xiaohongshu Workbench installer does not include the Codex CLI or Chrome, so install those first.",
     "heroTitle": "Ethan — an AI practitioner's experimental ground.",
     "heroLead": "I turn repetitive steps from real work into AI tools you can download, inspect, and improve. This site explains why each product exists, what it can do today, and how it actually works.",
     "viewWork": "Explore my work",
@@ -163,7 +162,7 @@ window.SITE_COPY = {
     "openXhsDetailsLabel": "Open the AI Xiaohongshu Workbench details",
     "novelDemoPosterAlt": "Pagekin 1.3.2 Chinese AI-character screenshot",
     "invoiceDemoPosterAlt": "InvoiceFlowAI demo cover",
-    "productIndexLabel": "Four products",
+    "productIndexLabel": "Three products",
     "indexNovel": "Pagekin",
     "indexNovelNote": "Plan, draft, review and revise",
     "indexXhs": "AI Xiaohongshu Workbench",
@@ -230,7 +229,6 @@ window.SITE_COPY = {
     "bubbleWords": [
       "orz",
       "Write",
-      "Invoice",
       "Dictate",
       "Hi!"
     ],
@@ -247,7 +245,7 @@ window.SITE_COPY = {
     "novelDemoVersion": "v1.3.0 historical Chinese recording",
     "novelDemoDuration": "32 sec",
     "brandLabel": "EthanYoQ home",
-    "faqQ4": "Where do my manuscripts, emails and recordings go?",
-    "faqA4": "Project files stay on your own computer. Content leaves it only when a tool calls a cloud model you configured. Pagekin sends the prompts and story context needed for generation, and stays on your computer when its models point to a local Ollama server. InvoiceFlowAI processes emails and invoice files locally, but sends invoice images to Zhipu when GLM recognition is on. Whisper Input sends your recording to a cloud speech-recognition service and the transcript to a language model for cleanup."
+    "faqQ4": "Where do my manuscripts and recordings go?",
+    "faqA4": "Project files stay on your own computer. Content leaves it only when a tool calls a cloud model you configured. Pagekin sends the prompts and story context needed for generation, and stays on your computer when its models point to a local Ollama server. Whisper Input sends your recording to a cloud speech-recognition service and the transcript to a language model for cleanup."
   }
 };
