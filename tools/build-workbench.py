@@ -261,13 +261,13 @@ PAGES = {
             "related": [("../revision-comparison/", "逐段对比修稿前后"), ("../scene-blueprint/", "把章节目标拆成场景蓝图")],
         },
         "en": {
-            "when": "Use it when a review returns many notes and you do not want an AI to apply all of them at once. Sort the notes into apply, defer and verify, with a reason for each, so the revision stays on target.",
+            "when": "A selective revision brief tells an editor which changes to make in this draft, which to leave for later and which need evidence. For example, if chapter one ends with Mara holding the key, your brief for chapter two could read: “Correct the scene so Mara still holds the key. Keep the repeated word ‘shook’ for rhythm. Check the chapter outline before marking the scene goal complete.”",
             "rules": [
                 "One note per line: apply, defer or verify | proposed edit | evidence or reason. Column one must be one of those three words.",
                 "The output groups the notes by decision and can be downloaded as TXT to use as this pass's instructions.",
                 "It does not judge the notes and sends nothing to a model.",
             ],
-            "pagekin": 'After a review, Pagekin lets you pick the notes to apply and add your own instructions before it revises the chapter. <a href="/en/ai-novel-writer/chapter-continuity/">See this in the chapter continuity tutorial</a>.',
+            "pagekin": 'In Pagekin, select only the notes you put in the apply group. Add any details the rewrite must preserve, then compare the draft with the original. To practice with a local model, <a href="https://github.com/EthanYoQ/Pagekin/blob/master/docs/examples/author-field-kit/local-dialogue/README.md">try the B17 dialogue exercise</a> and check who holds the ticket at each point. <a href="/en/ai-novel-writer/chapter-continuity/">See this in the chapter continuity tutorial</a>.',
             "related": [("../revision-comparison/", "Compare two scene drafts paragraph by paragraph"), ("../scene-blueprint/", "Turn a scene goal into a chapter blueprint")],
         },
     },
