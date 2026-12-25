@@ -261,6 +261,8 @@ PAGES = {
             "related": [("../revision-comparison/", "逐段对比修稿前后"), ("../scene-blueprint/", "把章节目标拆成场景蓝图")],
         },
         "en": {
+            "modified": "2026-12-21",
+            "updated": "Updated December 21, 2026 · by Ethan (EthanYoQ)",
             "when": "A selective revision brief tells an editor which changes to make in this draft, which to leave for later and which need evidence. For example, if chapter one ends with Mara holding the key, your brief for chapter two could read: “Correct the scene so Mara still holds the key. Keep the repeated word ‘shook’ for rhythm. Check the chapter outline before marking the scene goal complete.”",
             "rules": [
                 "One note per line: apply, defer or verify | proposed edit | evidence or reason. Column one must be one of those three words.",
@@ -404,7 +406,7 @@ def render_page(lang, key):
         {"@type": "WebApplication", "name": name, "url": SITE + page_path(lang, key), "description": desc,
          "inLanguage": LANG[lang], "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
          "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True,
-         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "dateModified": UPDATED,
+         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "dateModified": c.get("modified", UPDATED),
          "author": {"@type": "Person", "name": "Ethan", "alternateName": "EthanYoQ", "url": SITE + "/"},
          "isPartOf": {"@type": "CollectionPage", "name": ui["workbench"], "url": SITE + page_path(lang)}},
         breadcrumbs(lang, key, name)]}
@@ -429,7 +431,7 @@ def render_page(lang, key):
         + f'<section><h2>{ui["pagekin"]}</h2><p>{c["pagekin"]}</p><p><a href="{PRODUCT[lang]}">{ui["desktop"]}</a></p></section>'
         + f'<section><h2>{ui["related"]}</h2><ul>{related_html}</ul></section>'
         + f'<p><a href="https://github.com/EthanYoQ/Pagekin/tree/master/docs/examples/fiction-workbench/{key}">{ui["offline"]}</a></p>'
-        + f'<p><small>{ui["updated"]}</small></p>'
+        + f'<p><small>{c.get("updated", ui["updated"])}</small></p>'
         + '</main><script src="/ai-novel-writer/workbench/workbench.js?v=20261211"></script>'
         + '<script defer src="/ai-novel-writer/outbound.js"></script></body></html>'
     )
