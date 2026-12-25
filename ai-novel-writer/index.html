@@ -106,6 +106,7 @@
           <h1 data-font="smiley">书童 Pagekin，免费 AI 小说写作软件</h1>
           <p class="project-lead">书童 Pagekin 是由 EthanYoQ 维护的开源 AI 小说写作桌面软件，支持 Windows 和 macOS。新建一本书，整理人物与世界观，生成章节蓝图和草稿，再选择审稿建议、逐段确认修订。模型需要自行配置，作品保存在本机，云端调用费用另计。</p>
           <div class="hero-actions"><a class="button button-primary" href="https://github.com/EthanYoQ/Pagekin/releases/latest">下载桌面版</a><a class="button button-ghost" href="https://github.com/EthanYoQ/Pagekin/tree/8394d9a0de3128076b958a092f97440a9d17e721/docs/examples/grayglass-import" target="_blank" rel="noreferrer">先在 GitHub 对照两份分章样稿</a></div>
+          <p><a href="#positioning">免费能用哪些功能？</a> · <a href="#model-cost">估算一章的模型费用</a></p>
           <details id="official-download"><summary>官方下载哪个文件？Windows 与两种 Mac 的安装说明</summary><p>最新发行页由 EthanYoQ/Pagekin 提供。在 Assets 中，Windows x64 选 setup 的 .exe，苹果 M 系列选 arm64 的 .dmg，Intel Mac 选 x64 的 .dmg。Mac 可在苹果菜单的“关于本机”查看芯片。Source code 是源码压缩包。</p><p><a href="https://github.com/EthanYoQ/Pagekin/releases/latest">到 GitHub 官方发行页核对文件并下载</a> · <a href="https://github.com/EthanYoQ/Pagekin/discussions/997">安装前先看同一份稿件的分章实录</a></p></details>
           <p>书童 Pagekin 由 EthanYoQ 维护。本页为<a href="https://www.orz.md/ai-novel-writer/">官方主页</a>，源码见 <a href="https://github.com/EthanYoQ/Pagekin">Pagekin GitHub 源码</a>。</p>
           <p><a href="/ai-novel-writer/chapter-blueprint/#template">复制首章大纲模板</a>，先写下本章目标、关键冲突和结尾悬念。模板无需安装或登录。</p>
@@ -128,8 +129,13 @@
           <div><p class="readme-eyebrow">PRODUCT POSITION</p>
           <h2>适合逐章组织长篇的 AI 小说写作软件</h2>
           <p>Pagekin（书童）面向希望在 Windows 或 macOS 上组织长篇小说、并愿意自行配置模型的作者。人物、世界观、章节蓝图与正文保存在同一个写作项目中。先检查本章目标，再生成草稿，随后选择审稿建议并比较修改。</p>
-          <p>如果你正在选择免费或本地 AI 写小说工具，可以先看这三点：</p>
-          <ul><li><strong>不配模型，可以先试什么？</strong> 桌面软件按 GPL-3.0 免费提供。安装后，<a href="#manuscript-import">用《夜班簿》两章样稿试分章</a>：预览应列出「夜班簿」和「交班」。看章名无需配置 AI 模型。生成正文时可以连接本机 Ollama，或使用可能按量计费的云端服务。<a href="#faq">查看软件与模型费用</a>。</li><li><strong>本地保存与本地生成是两件事。</strong> 项目资料保存在本机；使用云端模型时，相关提示词和故事上下文会发送给服务商。使用本地 Ollama 需要另行准备模型和服务。<a href="#data">查看模型与数据说明</a>。</li><li><strong>先看一章，再决定是否适合。</strong> <a href="/ai-novel-writer/chapter-blueprint/">章节大纲模板与真实蓝图检查示例</a>展示 1.3.2 的首章规划，正文尚未生成。<a href="#install">安装与配置说明</a>列出开始使用的步骤。</li></ul>
+          <h3>免费能写到哪一步？用同一份稿子试三种方式</h3>
+          <ol>
+            <li><strong>不配模型，先试分章。</strong>书童按 GPL-3.0 免费开源。<a href="#manuscript-import">打开《夜班簿》样稿</a>，预览中应依次出现「夜班簿」和「交班」。到这一步可以关闭预览，无需调用模型。</li>
+            <li><strong>用本地 Ollama，试一次改写。</strong>从样稿里选两句叙述，要求改成对白，保留人物、时间和物品归属。对照原文检查谁在说话、谁拿着物品。<a href="#data">使用本机模型</a>需要合适的硬件和电力。想先看失败的例子，可以看<a href="https://github.com/EthanYoQ/Pagekin/blob/master/docs/examples/author-field-kit/local-dialogue/README.md">两句车票对白实测</a>。</li>
+            <li><strong>用云端模型，先算一次改稿的费用。</strong>只用公开样稿测试，相关上下文会发给服务商。书童不附送云端额度。把服务商账单里的输入量、输出量和对应单价填进<a href="#model-cost">模型费用计算器</a>，再把审稿和重试的费用加进去。</li>
+          </ol>
+          <p>准备写自己的长篇时，可以先<a href="/ai-novel-writer/chapter-blueprint/">对照真实首章蓝图检查细纲</a>，再看<a href="#install">安装与配置步骤</a>。</p>
           <blockquote><p>模型提供草稿和建议，作者决定故事方向以及采用哪些内容。</p></blockquote>
           </div>
         </section>
