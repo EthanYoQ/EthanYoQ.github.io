@@ -433,7 +433,7 @@ def render_page(lang, key):
         + f'<p><a href="https://github.com/EthanYoQ/Pagekin/tree/master/docs/examples/fiction-workbench/{key}">{ui["offline"]}</a></p>'
         + f'<p><small>{c.get("updated", ui["updated"])}</small></p>'
         + '</main><script src="/ai-novel-writer/workbench/workbench.js?v=20261211"></script>'
-        + '<script defer src="/ai-novel-writer/outbound.js"></script></body></html>'
+        + '<script defer src="/ai-novel-writer/outbound.js?v=20261227"></script></body></html>'
     )
 
 
