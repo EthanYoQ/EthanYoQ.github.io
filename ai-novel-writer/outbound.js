@@ -37,6 +37,32 @@
   const page = pages.get(location.pathname.replace(/index\.html$/, ""));
   if (!page || navigator.globalPrivacyControl || navigator.doNotTrack === "1") return;
 
+  // Keep attribution in this document only. Never send raw URLs or user IDs.
+  function source() {
+    const params = new URLSearchParams(location.search);
+    const from = params.get("utm_source");
+    const campaign = params.get("utm_campaign");
+    if (params.get("qa") === "pk70mobile") return "qa";
+    if (from === "x") return ["bird27", "hao27"].includes(campaign) ? campaign : "x";
+    if (from === "github") {
+      const allowed = new Map([
+        ["release", ["auction156"]], ["wiki", ["wiki_scarf", "wiki_manual"]],
+        ["discussion", ["welcome77_import", "welcome77_install"]]
+      ]);
+      return allowed.get(params.get("utm_medium"))?.includes(campaign) ? campaign : "github";
+    }
+    let host;
+    try { host = new URL(document.referrer).hostname; } catch { return "other_or_unknown"; }
+    if (/^(www\.)?google\.(com|[a-z]{2}|com\.[a-z]{2}|co\.[a-z]{2})$/.test(host)) return "google";
+    if (host === "bing.com" || host.endsWith(".bing.com")) return "bing";
+    if (["x.com", "t.co", "twitter.com"].includes(host)) return "x";
+    if (["github.com", "www.github.com"].includes(host)) return "github";
+    return ["orz.md", "www.orz.md"].includes(host) ? "internal" : "other_or_unknown";
+  }
+  const src = source();
+  const started = Date.now();
+  let clicked = false;
+
   function report(event) {
     if (!event.isTrusted || (event.type === "auxclick" && event.button !== 1)) return;
     const link = event.target.closest?.("a[href]");
@@ -47,7 +73,11 @@
     send(category);
   }
   function send(category) {
-    const query = new URLSearchParams({ page, to: category });
+    const elapsed = Date.now() - started;
+    const phase = category === "view" ? "view" :
+      elapsed < 0 || elapsed > 1800000 ? "late" : clicked ? "repeat" : "first";
+    if (category !== "view") clicked = true;
+    const query = new URLSearchParams({ page, to: category, src, phase });
     fetch("/ai-novel-writer/outbound.html?" + query, {
       credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store", keepalive: true
     }).catch(() => {});
@@ -58,4 +88,9 @@
   }, true);
   document.addEventListener("click", report, true);
   document.addEventListener("auxclick", report, true);
+  if (document.prerendering) {
+    document.addEventListener("prerenderingchange", () => send("view"), { once: true });
+  } else {
+    send("view");
+  }
 })();
